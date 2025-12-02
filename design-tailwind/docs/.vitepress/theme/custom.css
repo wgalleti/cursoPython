@@ -1,0 +1,276 @@
+/**
+ * Tema Roxo Customizado para VitePress
+ * Light e Dark mode com tons de roxo/violeta
+ */
+
+/* Importar fonte Inter - DEVE ser primeiro */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ===== CORES BASE - LIGHT MODE ===== */
+:root {
+  /* Brand Colors - Roxo */
+  --vp-c-brand-1: #8b5cf6;
+  --vp-c-brand-2: #7c3aed;
+  --vp-c-brand-3: #6d28d9;
+  --vp-c-brand-soft: rgba(139, 92, 246, 0.14);
+
+  /* Backgrounds */
+  --vp-c-bg: #ffffff;
+  --vp-c-bg-soft: #f9fafb;
+  --vp-c-bg-mute: #f3f4f6;
+  --vp-c-bg-alt: #faf5ff;
+
+  /* Textos */
+  --vp-c-text-1: #1f2937;
+  --vp-c-text-2: #4b5563;
+  --vp-c-text-3: #6b7280;
+
+  /* Bordas */
+  --vp-c-border: #e5e7eb;
+  --vp-c-divider: #e5e7eb;
+  --vp-c-gutter: #e5e7eb;
+
+  /* Tipografia */
+  --vp-font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  --vp-font-family-mono: 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace;
+
+  /* Home Hero */
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(135deg, #8b5cf6 0%, #a855f7 50%, #c084fc 100%);
+  --vp-home-hero-image-background-image: linear-gradient(135deg, rgba(139, 92, 246, 0.3) 0%, rgba(168, 85, 247, 0.3) 100%);
+  --vp-home-hero-image-filter: blur(44px);
+
+  /* Botoes */
+  --vp-button-brand-border: transparent;
+  --vp-button-brand-text: #ffffff;
+  --vp-button-brand-bg: #8b5cf6;
+  --vp-button-brand-hover-border: transparent;
+  --vp-button-brand-hover-text: #ffffff;
+  --vp-button-brand-hover-bg: #7c3aed;
+  --vp-button-brand-active-border: transparent;
+  --vp-button-brand-active-text: #ffffff;
+  --vp-button-brand-active-bg: #6d28d9;
+
+  /* Alt Button */
+  --vp-button-alt-border: #e5e7eb;
+  --vp-button-alt-text: #4b5563;
+  --vp-button-alt-bg: #f9fafb;
+  --vp-button-alt-hover-border: #8b5cf6;
+  --vp-button-alt-hover-text: #8b5cf6;
+  --vp-button-alt-hover-bg: #faf5ff;
+
+  /* Custom block - Tip */
+  --vp-custom-block-tip-border: #8b5cf6;
+  --vp-custom-block-tip-text: #4b5563;
+  --vp-custom-block-tip-bg: #faf5ff;
+  --vp-custom-block-tip-code-bg: rgba(139, 92, 246, 0.1);
+
+  /* Custom block - Info */
+  --vp-custom-block-info-border: #a855f7;
+  --vp-custom-block-info-text: #4b5563;
+  --vp-custom-block-info-bg: #fdf4ff;
+  --vp-custom-block-info-code-bg: rgba(168, 85, 247, 0.1);
+
+  /* Sidebar */
+  --vp-sidebar-bg-color: var(--vp-c-bg);
+
+  /* Code */
+  --vp-code-color: #8b5cf6;
+  --vp-code-bg: rgba(139, 92, 246, 0.08);
+
+  /* Code Block */
+  --vp-code-block-bg: #1e1b4b;
+  --vp-code-block-divider-color: rgba(139, 92, 246, 0.2);
+}
+
+/* ===== CORES - DARK MODE ===== */
+.dark {
+  /* Brand Colors - Roxo mais claro para contraste */
+  --vp-c-brand-1: #a78bfa;
+  --vp-c-brand-2: #8b5cf6;
+  --vp-c-brand-3: #c4b5fd;
+  --vp-c-brand-soft: rgba(167, 139, 250, 0.16);
+
+  /* Backgrounds - Tons escuros com hint de roxo */
+  --vp-c-bg: #0f0a1a;
+  --vp-c-bg-soft: #1a1525;
+  --vp-c-bg-mute: #221d2e;
+  --vp-c-bg-alt: #150f22;
+
+  /* Textos */
+  --vp-c-text-1: #f3f4f6;
+  --vp-c-text-2: #d1d5db;
+  --vp-c-text-3: #9ca3af;
+
+  /* Bordas */
+  --vp-c-border: #2d2640;
+  --vp-c-divider: #2d2640;
+  --vp-c-gutter: #221d2e;
+
+  /* Home Hero Dark */
+  --vp-home-hero-name-background: linear-gradient(135deg, #a78bfa 0%, #c4b5fd 50%, #ddd6fe 100%);
+  --vp-home-hero-image-background-image: linear-gradient(135deg, rgba(167, 139, 250, 0.4) 0%, rgba(196, 181, 253, 0.4) 100%);
+
+  /* Botoes Dark */
+  --vp-button-brand-bg: #8b5cf6;
+  --vp-button-brand-hover-bg: #a78bfa;
+  --vp-button-brand-active-bg: #7c3aed;
+
+  --vp-button-alt-border: #2d2640;
+  --vp-button-alt-text: #d1d5db;
+  --vp-button-alt-bg: #1a1525;
+  --vp-button-alt-hover-border: #8b5cf6;
+  --vp-button-alt-hover-text: #a78bfa;
+  --vp-button-alt-hover-bg: #221d2e;
+
+  /* Custom blocks Dark */
+  --vp-custom-block-tip-border: #8b5cf6;
+  --vp-custom-block-tip-text: #d1d5db;
+  --vp-custom-block-tip-bg: rgba(139, 92, 246, 0.1);
+  --vp-custom-block-tip-code-bg: rgba(139, 92, 246, 0.2);
+
+  --vp-custom-block-info-border: #a855f7;
+  --vp-custom-block-info-text: #d1d5db;
+  --vp-custom-block-info-bg: rgba(168, 85, 247, 0.1);
+  --vp-custom-block-info-code-bg: rgba(168, 85, 247, 0.2);
+
+  /* Code Dark */
+  --vp-code-color: #c4b5fd;
+  --vp-code-bg: rgba(139, 92, 246, 0.15);
+
+  /* Code Block Dark */
+  --vp-code-block-bg: #0c0815;
+}
+
+/* ===== ESTILOS ADICIONAIS ===== */
+
+/* Estilizacao geral */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Nav com blur */
+.VPNav {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Links com transicao suave */
+a {
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Hover nos links da sidebar */
+.VPSidebar .VPLink:hover {
+  color: var(--vp-c-brand-1);
+}
+
+/* Badge customizado */
+.VPBadge {
+  border-radius: 9999px;
+  font-weight: 500;
+}
+
+/* Scroll suave no codigo */
+.vp-code-group {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+div[class*='language-'] {
+  border-radius: 12px;
+}
+
+/* Feature cards */
+.VPFeature {
+  border-radius: 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.VPFeature:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px -8px rgba(139, 92, 246, 0.15);
+}
+
+.dark .VPFeature:hover {
+  box-shadow: 0 12px 24px -8px rgba(139, 92, 246, 0.25);
+}
+
+/* Hero image com glow */
+.VPHero .image-bg {
+  opacity: 0.8;
+}
+
+/* Animacao sutil no hero */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.VPHero .VPImage {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Codigo inline */
+:not(pre) > code {
+  border-radius: 6px;
+  padding: 2px 6px;
+  font-size: 0.9em;
+}
+
+/* Scrollbar customizada */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--vp-c-bg-soft);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--vp-c-brand-soft);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--vp-c-brand-1);
+}
+
+/* Tabelas */
+table {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th {
+  background: var(--vp-c-brand-soft);
+}
+
+/* Blockquotes */
+blockquote {
+  border-left-color: var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
+  border-radius: 0 12px 12px 0;
+}
+
+/* Selection */
+::selection {
+  background: rgba(139, 92, 246, 0.3);
+}
+
+/* Focus visible */
+:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+}
+
+/* Transicoes de tema */
+html.dark {
+  color-scheme: dark;
+}
+
+* {
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}

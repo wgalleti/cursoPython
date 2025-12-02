@@ -1,0 +1,16 @@
+{
+  "name": "curso-programacao-blog",
+  "version": "1.0.0",
+  "description": "Blog do Curso de Programacao para Adolescentes",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview"
+  },
+  "keywords": ["python", "django", "curso", "programacao"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "vitepress": "^1.5.0"
+  }
+}
