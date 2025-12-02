@@ -1,0 +1,172 @@
+{% extends 'base.html' %}
+
+{% block title %}Tabela de Classificação - Campeonato{% endblock %}
+
+{% block content %}
+<div class="card">
+    <div class="flex-between">
+        <h1 class="card-title">🏆 Tabela de Classificação</h1>
+        <a href="{% url 'times:home' %}" class="btn btn-secondary">Voltar</a>
+    </div>
+
+    <p style="margin-bottom: 1.5rem; color: #6c757d;">
+        Classificação atualizada automaticamente após cada partida finalizada.
+    </p>
+
+    {% if times %}
+    <div style="overflow-x: auto;">
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 50px;">Pos</th>
+                    <th>Time</th>
+                    <th class="text-center" style="width: 60px;">PTS</th>
+                    <th class="text-center" style="width: 50px;">J</th>
+                    <th class="text-center" style="width: 50px;">V</th>
+                    <th class="text-center" style="width: 50px;">E</th>
+                    <th class="text-center" style="width: 50px;">D</th>
+                    <th class="text-center" style="width: 50px;">GP</th>
+                    <th class="text-center" style="width: 50px;">GC</th>
+                    <th class="text-center" style="width: 60px;">SG</th>
+                    <th class="text-center" style="width: 70px;">%</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for time in times %}
+                <tr style="{% if forloop.counter <= 4 %}background: #e8f5e9;{% elif forloop.counter > times|length|add:'-4' %}background: #ffebee;{% endif %}">
+                    <td>
+                        {% if forloop.counter == 1 %}
+                            <span style="font-size: 1.2rem;">🥇</span>
+                        {% elif forloop.counter == 2 %}
+                            <span style="font-size: 1.2rem;">🥈</span>
+                        {% elif forloop.counter == 3 %}
+                            <span style="font-size: 1.2rem;">🥉</span>
+                        {% else %}
+                            <strong>{{ forloop.counter }}º</strong>
+                        {% endif %}
+                    </td>
+                    <td>
+                        <a href="{% url 'times:detalhe' time.id %}"
+                           style="text-decoration: none; color: #333; font-weight: 500;">
+                            {% if time.escudo %}
+                                <img src="{{ time.escudo.url }}" alt="{{ time.nome }}"
+                                     style="width: 24px; height: 24px; margin-right: 8px; vertical-align: middle;">
+                            {% endif %}
+                            {{ time.nome }}
+                        </a>
+                    </td>
+                    <td class="text-center">
+                        <strong style="font-size: 1.1rem; color: #667eea;">{{ time.pontos }}</strong>
+                    </td>
+                    <td class="text-center">{{ time.jogos }}</td>
+                    <td class="text-center" style="color: #28a745; font-weight: 500;">{{ time.vitorias }}</td>
+                    <td class="text-center" style="color: #ffc107; font-weight: 500;">{{ time.empates }}</td>
+                    <td class="text-center" style="color: #dc3545; font-weight: 500;">{{ time.derrotas }}</td>
+                    <td class="text-center">{{ time.gols_marcados }}</td>
+                    <td class="text-center">{{ time.gols_sofridos }}</td>
+                    <td class="text-center">
+                        {% if time.saldo_gols > 0 %}
+                            <span style="color: #28a745; font-weight: bold;">+{{ time.saldo_gols }}</span>
+                        {% elif time.saldo_gols < 0 %}
+                            <span style="color: #dc3545; font-weight: bold;">{{ time.saldo_gols }}</span>
+                        {% else %}
+                            <span style="color: #6c757d;">0</span>
+                        {% endif %}
+                    </td>
+                    <td class="text-center">
+                        <span class="badge {% if time.aproveitamento >= 60 %}badge-success{% elif time.aproveitamento >= 40 %}badge-warning{% else %}badge-danger{% endif %}">
+                            {{ time.aproveitamento }}%
+                        </span>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <div style="margin-top: 2rem; padding: 1rem; background: #f8f9fa; border-radius: 8px;">
+        <h3 style="margin-bottom: 1rem;">📊 Legenda</h3>
+        <div style="display: flex; gap: 2rem; flex-wrap: wrap; font-size: 0.9rem;">
+            <div>
+                <strong>PTS</strong> = Pontos
+            </div>
+            <div>
+                <strong>J</strong> = Jogos
+            </div>
+            <div>
+                <strong>V</strong> = Vitórias
+            </div>
+            <div>
+                <strong>E</strong> = Empates
+            </div>
+            <div>
+                <strong>D</strong> = Derrotas
+            </div>
+            <div>
+                <strong>GP</strong> = Gols Pró
+            </div>
+            <div>
+                <strong>GC</strong> = Gols Contra
+            </div>
+            <div>
+                <strong>SG</strong> = Saldo de Gols
+            </div>
+            <div>
+                <strong>%</strong> = Aproveitamento
+            </div>
+        </div>
+        <div style="margin-top: 1rem; display: flex; gap: 1.5rem; flex-wrap: wrap; font-size: 0.9rem;">
+            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <span style="display: inline-block; width: 16px; height: 16px; background: #e8f5e9; border-radius: 3px;"></span>
+                Zona de classificação
+            </div>
+            <div style="display: flex; align-items: center; gap: 0.5rem;">
+                <span style="display: inline-block; width: 16px; height: 16px; background: #ffebee; border-radius: 3px;"></span>
+                Zona de rebaixamento
+            </div>
+        </div>
+    </div>
+
+    {% else %}
+    <div style="text-align: center; padding: 3rem; color: #6c757d;">
+        <h2>📭 Nenhum time cadastrado</h2>
+        <p>Acesse o painel administrativo para cadastrar times.</p>
+        <a href="/admin/" class="btn" style="margin-top: 1rem;">Ir para Admin</a>
+    </div>
+    {% endif %}
+</div>
+
+<div class="card">
+    <h2 class="card-title">📈 Estatísticas do Campeonato</h2>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
+        <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; text-align: center;">
+            <div style="font-size: 2rem; font-weight: bold; color: #667eea;">{{ times|length }}</div>
+            <div style="color: #6c757d;">Times participantes</div>
+        </div>
+
+        <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; text-align: center;">
+            <div style="font-size: 2rem; font-weight: bold; color: #28a745;">
+                {% with total_gols=0 %}
+                {% for time in times %}
+                    {% with total_gols=total_gols|add:time.gols_marcados %}
+                    {% endwith %}
+                {% endfor %}
+                {% endwith %}
+                ⚽
+            </div>
+            <div style="color: #6c757d;">Gols marcados</div>
+        </div>
+
+        <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 8px; text-align: center;">
+            {% if times %}
+                <div style="font-size: 1.5rem; font-weight: bold; color: #ffc107;">{{ times.0.nome }}</div>
+                <div style="color: #6c757d;">Líder atual</div>
+            {% else %}
+                <div style="font-size: 1.5rem; font-weight: bold; color: #6c757d;">-</div>
+                <div style="color: #6c757d;">Líder atual</div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}
