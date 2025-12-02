@@ -50,7 +50,7 @@ features:
 
 ## Por que usar estes templates?
 
-Este projeto foi criado para o **Curso de Programacao para Adolescentes**, onde desenvolvemos um sistema de gerenciamento de campeonato de futebol usando **Python** e **Django**.
+Este projeto foi criado para o **Curso de Programacao em Python**, onde desenvolvemos um sistema de gerenciamento de campeonato de futebol usando **Python** e **Django**.
 
 Os templates fornecem uma base visual moderna e profissional, permitindo que os alunos foquem na logica de programacao enquanto tem uma interface atraente.
 

@@ -14,7 +14,7 @@ Este projeto oferece:
 
 ## Para quem e este projeto?
 
-Este material foi desenvolvido especialmente para o **Curso de Programacao para Adolescentes**, mas pode ser utilizado por qualquer pessoa que queira criar uma interface moderna para projetos Django.
+Este material foi desenvolvido especialmente para o **Curso de Programacao em Python**, mas pode ser utilizado por qualquer pessoa que queira criar uma interface moderna para projetos Django.
 
 ::: info Nivel de conhecimento
 Os templates assumem conhecimento basico de HTML e CSS. Familiaridade com Tailwind CSS e util, mas nao obrigatoria.

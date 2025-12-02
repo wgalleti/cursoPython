@@ -22,7 +22,7 @@ export default defineConfig({
     ['meta', { name: 'theme-color', content: '#8b5cf6' }],
     ['meta', { name: 'og:type', content: 'website' }],
     ['meta', { name: 'og:locale', content: 'pt_BR' }],
-    ['meta', { name: 'og:title', content: 'Curso de Programacao para Adolescentes' }],
+    ['meta', { name: 'og:title', content: 'Curso de Programacao em Python' }],
     ['meta', { name: 'og:description', content: 'Aprenda Python e Django construindo um sistema real' }],
   ],
 
@@ -38,30 +38,40 @@ export default defineConfig({
       {
         text: 'Modulos',
         items: [
-          { text: 'Fase 1: Descobrindo', items: [
-            { text: '0. Introducao', link: '/modulos/00-introducao' },
-            { text: '1. Logica e Algoritmos', link: '/modulos/01-logica-e-algoritmos' },
-          ]},
-          { text: 'Fase 2: Fundamentos', items: [
-            { text: '2. Variaveis e Tipos', link: '/modulos/02-variaveis-e-tipos' },
-            { text: '3. Operadores', link: '/modulos/03-operadores-e-expressoes' },
-            { text: '4. Condicionais', link: '/modulos/04-estruturas-condicionais' },
-            { text: '5. Repeticao', link: '/modulos/05-estruturas-de-repeticao' },
-          ]},
-          { text: 'Fase 3: Organizando Dados', items: [
-            { text: '6. Listas e Tuplas', link: '/modulos/06-listas-e-tuplas' },
-            { text: '7. Dicionarios', link: '/modulos/07-dicionarios-e-conjuntos' },
-            { text: '8. Funcoes', link: '/modulos/08-funcoes' },
-          ]},
-          { text: 'Fase 4: Evolucao', items: [
-            { text: '9. Orientacao a Objetos', link: '/modulos/09-orientacao-a-objetos' },
-            { text: '10. Arquivos e Excecoes', link: '/modulos/10-arquivos-e-excecoes' },
-          ]},
-          { text: 'Fase 5: Web', items: [
-            { text: '11. Introducao Web', link: '/modulos/11-introducao-web' },
-            { text: '12. HTML e CSS', link: '/modulos/12-html-css-basico' },
-            { text: '13. Django Setup', link: '/modulos/13-django-setup' },
-          ]},
+          {
+            text: 'Fase 1: Descobrindo', items: [
+              { text: '0. Introducao', link: '/modulos/00-introducao' },
+              { text: '1. Logica e Algoritmos', link: '/modulos/01-logica-e-algoritmos' },
+            ]
+          },
+          {
+            text: 'Fase 2: Fundamentos', items: [
+              { text: '2. Variaveis e Tipos', link: '/modulos/02-variaveis-e-tipos' },
+              { text: '3. Operadores', link: '/modulos/03-operadores-e-expressoes' },
+              { text: '4. Condicionais', link: '/modulos/04-estruturas-condicionais' },
+              { text: '5. Repeticao', link: '/modulos/05-estruturas-de-repeticao' },
+            ]
+          },
+          {
+            text: 'Fase 3: Organizando Dados', items: [
+              { text: '6. Listas e Tuplas', link: '/modulos/06-listas-e-tuplas' },
+              { text: '7. Dicionarios', link: '/modulos/07-dicionarios-e-conjuntos' },
+              { text: '8. Funcoes', link: '/modulos/08-funcoes' },
+            ]
+          },
+          {
+            text: 'Fase 4: Evolucao', items: [
+              { text: '9. Orientacao a Objetos', link: '/modulos/09-orientacao-a-objetos' },
+              { text: '10. Arquivos e Excecoes', link: '/modulos/10-arquivos-e-excecoes' },
+            ]
+          },
+          {
+            text: 'Fase 5: Web', items: [
+              { text: '11. Introducao Web', link: '/modulos/11-introducao-web' },
+              { text: '12. HTML e CSS', link: '/modulos/12-html-css-basico' },
+              { text: '13. Django Setup', link: '/modulos/13-django-setup' },
+            ]
+          },
         ]
       },
       { text: 'Projeto Final', link: '/projeto/' },
@@ -136,8 +146,8 @@ export default defineConfig({
 
     // Rodape
     footer: {
-      message: 'Curso de Programacao para Adolescentes',
-      copyright: 'Feito com massa pelo Pedro'
+      message: 'Curso de Programacao em Python',
+      copyright: 'Feito por William Gallëti 🤙🏻'
     },
 
     // Busca
