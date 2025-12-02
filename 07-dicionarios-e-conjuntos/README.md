@@ -1,8 +1,8 @@
 # 🗺️ Módulo 07: Organizando Dados Complexos com Dicionários
 
-## 📖 O Problema do Paulo
+## 📖 O Problema do Pedro
 
-Paulo tinha organizado os times em listas. Mas olhou para o código e viu isso:
+Pedro tinha organizado os times em listas. Mas olhou para o código e viu isso:
 
 ```python
 times = ["Estrela Negra", "Trovão FC", "Leões", "Águias"]
@@ -24,7 +24,7 @@ print(f"Vitórias: {vitorias[indice]}")
 
 > "Caramba, são 5 listas diferentes e preciso lembrar que o índice é o mesmo em todas. E se eu quiser buscar pelo NOME do time? E se eu quiser guardar TUDO junto?"
 
-Paulo precisava de uma estrutura que guardasse **dados com etiquetas** - chave e valor juntos. Foi quando descobriu os **DICIONÁRIOS**!
+Pedro precisava de uma estrutura que guardasse **dados com etiquetas** - chave e valor juntos. Foi quando descobriu os **DICIONÁRIOS**!
 
 ---
 
@@ -78,7 +78,7 @@ time = {}
 # Dicionário com dados
 time = {
     "nome": "Estrela Negra",
-    "cidade": "São Paulo",
+    "cidade": "São Pedro",
     "pontos": 18,
     "gols_marcados": 22,
     "gols_sofridos": 10
@@ -209,7 +209,7 @@ for chave, valor in time.items():
 
 ---
 
-## 💻 Paulo Cria a Ficha do Time
+## 💻 Pedro Cria a Ficha do Time
 
 ```python
 # ======================================
@@ -265,7 +265,7 @@ print("=" * 50)
 
 ## 📋 Lista de Dicionários - O Poder Real!
 
-Paulo percebeu que podia ter uma **lista onde cada elemento é um dicionário**:
+Pedro percebeu que podia ter uma **lista onde cada elemento é um dicionário**:
 
 ```python
 # TODOS os times do campeonato!
@@ -300,7 +300,7 @@ for time in times:
 
 ---
 
-## 💻 Paulo Cria o Sistema Completo
+## 💻 Pedro Cria o Sistema Completo
 
 ```python
 # ======================================
@@ -390,7 +390,7 @@ print(f"\n🥇 Líder: {times[0]['nome']}")
 
 ## 🎭 Conjuntos (Sets) - Coleções Sem Repetição
 
-Paulo descobriu outra estrutura útil: **conjuntos** não permitem duplicatas!
+Pedro descobriu outra estrutura útil: **conjuntos** não permitem duplicatas!
 
 ```python
 # Criando um conjunto
@@ -406,7 +406,7 @@ goleadores_unicos = set(goleadores)
 print(goleadores_unicos)  # {'Pedro', 'João', 'Maria'}
 ```
 
-### Paulo usa para verificar cartões:
+### Pedro usa para verificar cartões:
 
 ```python
 # Times que já levaram cartão vermelho
@@ -519,7 +519,7 @@ print(numeros[0])  # ❌ TypeError! Conjunto não tem índice
 
 ## 🏆 Desafio do Módulo
 
-Paulo quer que você crie um **sistema completo de gerenciamento** que:
+Pedro quer que você crie um **sistema completo de gerenciamento** que:
 
 1. Cadastre N times (cada um como dicionário)
 2. Registre partidas entre os times
@@ -562,7 +562,7 @@ Paulo quer que você crie um **sistema completo de gerenciamento** que:
 
 ## ➡️ Próximo Passo
 
-Paulo estava feliz! O sistema funcionava. Mas olhou para o código e viu:
+Pedro estava feliz! O sistema funcionava. Mas olhou para o código e viu:
 
 ```python
 # Calcular pontos
@@ -581,7 +581,7 @@ pontos = vitorias * 3 + empates
 
 > "Estou repetindo o MESMO código em vários lugares! Se a regra mudar (tipo, vitória valer 4 pontos), vou ter que mudar em 10 lugares diferentes. Preciso de um jeito de escrever esse código UMA VEZ e usar em vários lugares..."
 
-No próximo módulo, Paulo vai descobrir as **FUNÇÕES**!
+No próximo módulo, Pedro vai descobrir as **FUNÇÕES**!
 
 **[Módulo 08 - Funções →](../08-funcoes/README.md)**
 

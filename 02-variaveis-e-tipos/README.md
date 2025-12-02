@@ -1,8 +1,8 @@
 # 📦 Módulo 02: Guardando Informações
 
-## 📖 O Problema do Paulo
+## 📖 O Problema do Pedro
 
-Paulo começou a pensar nos dados do campeonato:
+Pedro começou a pensar nos dados do campeonato:
 
 > "Preciso guardar o nome dos times, os gols de cada partida, os pontos... mas como eu faço isso no Python?"
 
@@ -19,7 +19,7 @@ Mas percebeu um problema:
 
 > "E se eu precisar usar esses valores depois? Se eu quiser somar os pontos? Como vou saber qual número é de qual time?"
 
-Paulo precisava de uma forma de **guardar** e **identificar** essas informações. Foi quando descobriu as **VARIÁVEIS**!
+Pedro precisava de uma forma de **guardar** e **identificar** essas informações. Foi quando descobriu as **VARIÁVEIS**!
 
 ---
 
@@ -52,7 +52,7 @@ pontos = 15
 gols_marcados = 23
 ```
 
-**Agora Paulo pode usar esses valores em qualquer lugar!**
+**Agora Pedro pode usar esses valores em qualquer lugar!**
 
 ```python
 nome_time = "Estrela Negra"
@@ -74,9 +74,9 @@ Se ganhar mais um jogo: 18
 
 ## 🎨 Tipos de Dados
 
-Paulo descobriu que existem diferentes **tipos** de informação. O Python precisa saber que tipo é para trabalhar corretamente.
+Pedro descobriu que existem diferentes **tipos** de informação. O Python precisa saber que tipo é para trabalhar corretamente.
 
-### Os tipos que Paulo vai usar:
+### Os tipos que Pedro vai usar:
 
 | Tipo | Nome em Python | Exemplo | Uso no Campeonato |
 |------|----------------|---------|-------------------|
@@ -92,7 +92,7 @@ Usado para nomes, mensagens. **Sempre entre aspas!**
 ```python
 # Dados do time
 nome_time = "Estrela Negra"
-cidade = "São Paulo"
+cidade = "São Pedro"
 estadio = "Arena Estrela"
 cor_principal = "Preto e Amarelo"
 
@@ -138,9 +138,9 @@ pode_jogar = True
 
 ---
 
-## 💻 Paulo Cria as Variáveis do Campeonato
+## 💻 Pedro Cria as Variáveis do Campeonato
 
-Paulo começou a organizar os dados:
+Pedro começou a organizar os dados:
 
 ```python
 # =====================
@@ -149,7 +149,7 @@ Paulo começou a organizar os dados:
 
 # Dados de um time
 nome_time = "Estrela Negra"
-cidade = "São Paulo"
+cidade = "São Pedro"
 fundacao = 1985
 
 # Estatísticas
@@ -183,7 +183,7 @@ print(f"📊 Saldo: {saldo_gols}")
 ========================================
 ⚽ Estrela Negra
 ========================================
-📍 Cidade: São Paulo
+📍 Cidade: São Pedro
 📅 Fundação: 1985
 🏆 Pontos: 16
 ✅ Vitórias: 5
@@ -197,7 +197,7 @@ print(f"📊 Saldo: {saldo_gols}")
 
 ## 📝 Regras para Nomear Variáveis
 
-Paulo aprendeu que existe um jeito certo de criar nomes:
+Pedro aprendeu que existe um jeito certo de criar nomes:
 
 ### ✅ PODE:
 
@@ -242,7 +242,7 @@ nome_completo_do_time = "Estrela Negra FC"
 
 ## 🔄 Convertendo Tipos
 
-Paulo precisou converter dados. Por exemplo, quando o usuário digita algo:
+Pedro precisou converter dados. Por exemplo, quando o usuário digita algo:
 
 ```python
 # input() sempre retorna TEXTO (string)
@@ -284,11 +284,11 @@ print(f"\n⚽ {time_casa} {gols_casa} x {gols_visitante} {time_visitante}")
 
 ## 🌍 Em Outras Linguagens
 
-Paulo ficou curioso e viu como seria em outras linguagens:
+Pedro ficou curioso e viu como seria em outras linguagens:
 
 **Python** (não precisa declarar tipo):
 ```python
-nome = "Paulo"
+nome = "Pedro"
 idade = 15
 altura = 1.75
 estudante = True
@@ -296,7 +296,7 @@ estudante = True
 
 **JavaScript** (parecido com Python):
 ```javascript
-let nome = "Paulo";
+let nome = "Pedro";
 let idade = 15;
 let altura = 1.75;
 let estudante = true;
@@ -304,7 +304,7 @@ let estudante = true;
 
 **Java** (precisa declarar o tipo):
 ```java
-String nome = "Paulo";
+String nome = "Pedro";
 int idade = 15;
 double altura = 1.75;
 boolean estudante = true;
@@ -312,7 +312,7 @@ boolean estudante = true;
 
 **Go** (tipo obrigatório, mas pode inferir):
 ```go
-nome := "Paulo"
+nome := "Pedro"
 idade := 15
 altura := 1.75
 estudante := true
@@ -324,7 +324,7 @@ estudante := true
 
 ## 🎮 f-strings: O Jeito Profissional
 
-Paulo descobriu um jeito muito mais fácil de montar textos:
+Pedro descobriu um jeito muito mais fácil de montar textos:
 
 ### Jeito antigo (funciona, mas é chato):
 
@@ -403,7 +403,7 @@ total = gols + 3              # ✅
 
 ## 🏆 Desafio do Módulo
 
-Paulo quer que você crie o cadastro de UM TIME com:
+Pedro quer que você crie o cadastro de UM TIME com:
 
 1. Nome do time
 2. Cidade
@@ -465,7 +465,7 @@ Aproveitamento: 66.7%
 
 ## ➡️ Próximo Passo
 
-Paulo conseguiu guardar os dados do time! Mas percebeu outro problema:
+Pedro conseguiu guardar os dados do time! Mas percebeu outro problema:
 
 ```python
 pontos = vitorias * 3 + empates * 1
@@ -475,7 +475,7 @@ aproveitamento = pontos / (jogos * 3) * 100
 
 > "Estou fazendo várias contas, mas será que estou usando os operadores certos? Como funciona a ordem dessas operações?"
 
-No próximo módulo, Paulo vai dominar os **operadores** para fazer todos os cálculos do campeonato!
+No próximo módulo, Pedro vai dominar os **operadores** para fazer todos os cálculos do campeonato!
 
 **[Módulo 03 - Fazendo Cálculos →](../03-operadores-e-expressoes/README.md)**
 

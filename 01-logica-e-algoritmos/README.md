@@ -1,14 +1,14 @@
 # 🧠 Módulo 01: Pensando Como Programador
 
-## 📖 O Problema do Paulo
+## 📖 O Problema do Pedro
 
-Paulo estava empolgado! Já sabia fazer o Python mostrar coisas na tela. Mas quando sentou pra criar o sistema do campeonato, travou.
+Pedro estava empolgado! Já sabia fazer o Python mostrar coisas na tela. Mas quando sentou pra criar o sistema do campeonato, travou.
 
 > "Tá... e agora? Por onde eu começo? São 8 times, várias partidas, pontos... como eu organizo isso tudo?"
 
 Ele percebeu que antes de programar, precisava **PENSAR** em como o sistema funcionaria. Precisava de um **plano**.
 
-Foi aí que Paulo descobriu algo importante: **programar é 80% pensar e 20% escrever código**.
+Foi aí que Pedro descobriu algo importante: **programar é 80% pensar e 20% escrever código**.
 
 ---
 
@@ -16,7 +16,7 @@ Foi aí que Paulo descobriu algo importante: **programar é 80% pensar e 20% esc
 
 Um **algoritmo** é simplesmente uma **sequência de passos** para resolver um problema.
 
-Paulo percebeu que já usava algoritmos no dia a dia sem saber:
+Pedro percebeu que já usava algoritmos no dia a dia sem saber:
 
 ### Algoritmo: Fazer um miojo 🍜
 
@@ -36,9 +36,9 @@ Paulo percebeu que já usava algoritmos no dia a dia sem saber:
 
 Pronto! Isso é um algoritmo. Passos claros, em ordem, para alcançar um objetivo.
 
-### Algoritmo do Paulo: Determinar o vencedor de uma partida
+### Algoritmo do Pedro: Determinar o vencedor de uma partida
 
-Paulo pensou: "Como eu descubro quem ganhou um jogo?"
+Pedro pensou: "Como eu descubro quem ganhou um jogo?"
 
 ```
 INÍCIO
@@ -74,7 +74,7 @@ Todo algoritmo tem 3 partes básicas:
 └──────────────────────────────────────┘
 ```
 
-**Exemplo no campeonato do Paulo:**
+**Exemplo no campeonato do Pedro:**
 
 | Parte | Exemplo |
 |-------|---------|
@@ -86,7 +86,7 @@ Todo algoritmo tem 3 partes básicas:
 
 ## 🔢 Lógica Booleana - Verdadeiro ou Falso
 
-Paulo descobriu que computadores são bem simples: eles só entendem **VERDADEIRO** ou **FALSO**.
+Pedro descobriu que computadores são bem simples: eles só entendem **VERDADEIRO** ou **FALSO**.
 
 ### Exemplos de afirmações:
 
@@ -99,7 +99,7 @@ Paulo descobriu que computadores são bem simples: eles só entendem **VERDADEIR
 
 ### Operadores Lógicos
 
-Paulo aprendeu que pode combinar afirmações:
+Pedro aprendeu que pode combinar afirmações:
 
 **E (AND)** - As duas precisam ser verdadeiras:
 ```
@@ -122,7 +122,7 @@ NÃO "Está chovendo" = Está fazendo sol
 
 ## 📋 Tabela Verdade
 
-Paulo adorou isso! É tipo uma "cola" de lógica:
+Pedro adorou isso! É tipo uma "cola" de lógica:
 
 ### Tabela do E (AND):
 
@@ -146,7 +146,7 @@ Paulo adorou isso! É tipo uma "cola" de lógica:
 
 > **Resumo:** Só é falso se AS DUAS forem falsas
 
-### Exemplo prático do Paulo:
+### Exemplo prático do Pedro:
 
 ```
 Time pode ser campeão SE:
@@ -162,7 +162,7 @@ Time vai pra final SE:
 
 ## 📊 Fluxogramas - Desenhando a Lógica
 
-Paulo descobriu que podia DESENHAR seu algoritmo. Isso se chama **fluxograma**.
+Pedro descobriu que podia DESENHAR seu algoritmo. Isso se chama **fluxograma**.
 
 ### Símbolos básicos:
 
@@ -173,7 +173,7 @@ Paulo descobriu que podia DESENHAR seu algoritmo. Isso se chama **fluxograma**.
  →   = Seta de fluxo
 ```
 
-### Fluxograma do Paulo: Quem venceu a partida?
+### Fluxograma do Pedro: Quem venceu a partida?
 
 ```
        ╭─────────────╮
@@ -218,13 +218,13 @@ Paulo descobriu que podia DESENHAR seu algoritmo. Isso se chama **fluxograma**.
                ╰─────────────╯
 ```
 
-Paulo pensou: "Se eu desenho antes, fica muito mais fácil programar depois!"
+Pedro pensou: "Se eu desenho antes, fica muito mais fácil programar depois!"
 
 ---
 
 ## 💻 Testando a Lógica no Python
 
-Paulo quis ver isso funcionando:
+Pedro quis ver isso funcionando:
 
 ### Comparações (retornam True ou False):
 
@@ -321,9 +321,9 @@ Percebeu? A lógica é a MESMA em todas as linguagens! Muda só a forma de escre
 
 ---
 
-## 📝 Planejando o Sistema do Paulo
+## 📝 Planejando o Sistema do Pedro
 
-Antes de codar mais, Paulo fez um planejamento:
+Antes de codar mais, Pedro fez um planejamento:
 
 ### O que o sistema precisa fazer:
 
@@ -378,7 +378,7 @@ False  # ✅ Funciona
 
 ## 🏆 Desafio do Módulo
 
-Paulo quer que você pense no seguinte:
+Pedro quer que você pense no seguinte:
 
 **Um jogo terminou Flamengo 3 x 1 Vasco.**
 
@@ -424,7 +424,7 @@ Depois, tente fazer em Python!
 
 ## ➡️ Próximo Passo
 
-Paulo já sabe pensar logicamente e planejar. Mas percebeu algo no código:
+Pedro já sabe pensar logicamente e planejar. Mas percebeu algo no código:
 
 ```python
 gols_flamengo = 3
@@ -436,7 +436,7 @@ gols_botafogo = 0
 
 > "Caramba, se eu tiver 8 times, vou ter que criar variáveis pra cada um? E se tiver 20 times? Preciso entender melhor como guardar essas informações..."
 
-No próximo módulo, Paulo vai aprender sobre **variáveis e tipos de dados**!
+No próximo módulo, Pedro vai aprender sobre **variáveis e tipos de dados**!
 
 **[Módulo 02 - Guardando Informações →](../02-variaveis-e-tipos/README.md)**
 

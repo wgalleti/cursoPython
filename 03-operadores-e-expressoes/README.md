@@ -1,8 +1,8 @@
 # 🧮 Módulo 03: Fazendo os Cálculos do Campeonato
 
-## 📖 O Problema do Paulo
+## 📖 O Problema do Pedro
 
-Paulo já tinha as variáveis do campeonato, mas agora precisava fazer os cálculos:
+Pedro já tinha as variáveis do campeonato, mas agora precisava fazer os cálculos:
 
 ```python
 vitorias = 5
@@ -15,7 +15,7 @@ jogos = 8
 
 > "Preciso calcular os pontos, o saldo de gols, o aproveitamento... mas como faço essas contas no Python?"
 
-Paulo descobriu os **OPERADORES** - os símbolos que fazem as operações matemáticas e lógicas!
+Pedro descobriu os **OPERADORES** - os símbolos que fazem as operações matemáticas e lógicas!
 
 ---
 
@@ -33,7 +33,7 @@ São as operações matemáticas básicas:
 | `%` | Resto (Módulo) | `17 % 5` | `2` |
 | `**` | Potência | `2 ** 3` | `8` |
 
-### Paulo calcula os pontos:
+### Pedro calcula os pontos:
 
 ```python
 # Dados do time
@@ -57,7 +57,7 @@ Empates: 2 × 1 = 2
 Total de pontos: 17
 ```
 
-### Paulo calcula o saldo de gols:
+### Pedro calcula o saldo de gols:
 
 ```python
 gols_marcados = 15
@@ -70,7 +70,7 @@ print(f"Gols sofridos: {gols_sofridos}")
 print(f"Saldo de gols: {saldo}")
 ```
 
-### Paulo calcula o aproveitamento:
+### Pedro calcula o aproveitamento:
 
 ```python
 pontos = 17
@@ -119,13 +119,13 @@ aproveitamento = pontos / jogos * 3 * 100   # ❌ Errado!
 aproveitamento = (pontos / (jogos * 3)) * 100  # ✅ Certo!
 ```
 
-> **Dica do Paulo:** Na dúvida, use parênteses! Deixa o código mais claro.
+> **Dica do Pedro:** Na dúvida, use parênteses! Deixa o código mais claro.
 
 ---
 
 ## 🔢 Divisão Inteira e Resto
 
-Paulo descobriu dois operadores muito úteis:
+Pedro descobriu dois operadores muito úteis:
 
 ### Divisão Inteira (`//`):
 
@@ -163,7 +163,7 @@ else:
 
 ## 🔀 Operadores de Comparação
 
-Paulo precisava comparar valores para decidir quem ganhou:
+Pedro precisava comparar valores para decidir quem ganhou:
 
 | Operador | Significado | Exemplo |
 |----------|-------------|---------|
@@ -174,7 +174,7 @@ Paulo precisava comparar valores para decidir quem ganhou:
 | `>=` | Maior ou igual | `5 >= 5` → `True` |
 | `<=` | Menor ou igual | `4 <= 5` → `True` |
 
-### Paulo determina o vencedor:
+### Pedro determina o vencedor:
 
 ```python
 gols_casa = 3
@@ -195,7 +195,7 @@ print(f"Empate? {empate}")                # False
 
 ## 🔗 Operadores Lógicos
 
-Paulo precisava combinar condições:
+Pedro precisava combinar condições:
 
 | Operador | Significado | Quando é True |
 |----------|-------------|---------------|
@@ -203,7 +203,7 @@ Paulo precisava combinar condições:
 | `or` | OU | Pelo menos uma verdadeira |
 | `not` | NÃO | Inverte o valor |
 
-### Paulo verifica classificação:
+### Pedro verifica classificação:
 
 ```python
 pontos = 17
@@ -251,7 +251,7 @@ pontos *= 2    # multiplica e atribui
 pontos /= 2    # divide e atribui
 ```
 
-### Paulo atualiza pontuação:
+### Pedro atualiza pontuação:
 
 ```python
 # Time começa com 0 pontos
@@ -280,7 +280,7 @@ print(f"\nTotal: {pontos_time} pontos")
 
 ---
 
-## 💻 Paulo Monta o Sistema de Cálculos
+## 💻 Pedro Monta o Sistema de Cálculos
 
 ```python
 # ================================
@@ -424,7 +424,7 @@ total = gols + 2  # ✅ Agora funciona
 
 ## 🏆 Desafio do Módulo
 
-Paulo quer que você crie uma **calculadora completa de estatísticas** que:
+Pedro quer que você crie uma **calculadora completa de estatísticas** que:
 
 1. Receba os dados de um time (nome, jogos, V, E, D, gols pró/contra)
 2. Calcule:
@@ -467,7 +467,7 @@ Paulo quer que você crie uma **calculadora completa de estatísticas** que:
 
 ## ➡️ Próximo Passo
 
-Paulo agora consegue fazer todos os cálculos. Mas surgiu um novo problema:
+Pedro agora consegue fazer todos os cálculos. Mas surgiu um novo problema:
 
 ```python
 casa_venceu = gols_casa > gols_visitante  # True ou False
@@ -480,7 +480,7 @@ casa_venceu = gols_casa > gols_visitante  # True ou False
 
 > "Preciso que o programa tome DECISÕES! Faça uma coisa se for verdade, outra se for falso..."
 
-No próximo módulo, Paulo vai aprender as **estruturas condicionais** (if/else)!
+No próximo módulo, Pedro vai aprender as **estruturas condicionais** (if/else)!
 
 **[Módulo 04 - Tomando Decisões →](../04-estruturas-condicionais/README.md)**
 

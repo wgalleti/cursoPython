@@ -1,8 +1,8 @@
 # 💾 Módulo 10: Salvando Dados e Tratando Erros
 
-## 📖 O Problema do Paulo
+## 📖 O Problema do Pedro
 
-Paulo estava orgulhoso do sistema com classes. Mas teve uma surpresa:
+Pedro estava orgulhoso do sistema com classes. Mas teve uma surpresa:
 
 ```python
 # Rodou o programa
@@ -29,7 +29,7 @@ gols = int(input("Quantos gols? "))
 
 > "Se o usuário digitar errado, o programa trava! Preciso tratar esses erros..."
 
-Paulo descobriu como trabalhar com **ARQUIVOS** e **EXCEÇÕES**!
+Pedro descobriu como trabalhar com **ARQUIVOS** e **EXCEÇÕES**!
 
 ---
 
@@ -155,7 +155,7 @@ print(dados_carregados["times"][0]["nome"])  # Estrela Negra
 
 ---
 
-## 💻 Paulo Implementa Salvar/Carregar
+## 💻 Pedro Implementa Salvar/Carregar
 
 ```python
 import json
@@ -288,7 +288,7 @@ finally:
 
 ---
 
-## 💻 Paulo Cria Input Seguro
+## 💻 Pedro Cria Input Seguro
 
 ```python
 def ler_inteiro(mensagem, minimo=None, maximo=None):
@@ -676,7 +676,7 @@ except ValueError:
 
 ## 🏆 Desafio do Módulo
 
-Paulo quer que você crie um **sistema completo de campeonato** que:
+Pedro quer que você crie um **sistema completo de campeonato** que:
 
 1. Salva e carrega automaticamente de arquivo JSON
 2. Trata todos os erros de entrada do usuário
@@ -721,13 +721,13 @@ Paulo quer que você crie um **sistema completo de campeonato** que:
 
 ## ➡️ Próximo Passo
 
-Paulo agora tinha um sistema completo em Python! Os dados salvavam, os erros eram tratados. Mas surgiu uma ideia:
+Pedro agora tinha um sistema completo em Python! Os dados salvavam, os erros eram tratados. Mas surgiu uma ideia:
 
 > "O sistema funciona, mas só roda no meu computador... E se eu quisesse que outras pessoas usassem? Tipo, acessar pelo celular ou qualquer computador? Sem instalar nada?"
 
-O amigo dele falou: "Paulo, você precisa colocar isso na **WEB**! Criar um site que qualquer pessoa pode acessar!"
+O amigo dele falou: "Pedro, você precisa colocar isso na **WEB**! Criar um site que qualquer pessoa pode acessar!"
 
-No próximo módulo, Paulo vai descobrir como a **internet** funciona e dar os primeiros passos para levar o sistema para a web!
+No próximo módulo, Pedro vai descobrir como a **internet** funciona e dar os primeiros passos para levar o sistema para a web!
 
 **[Módulo 11 - Introdução à Web →](../11-introducao-web/README.md)**
 

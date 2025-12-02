@@ -1,38 +1,38 @@
 # Módulo 12: HTML e CSS Básico
 
-## O Problema do Paulo
+## O Problema do Pedro
 
-No módulo anterior, Paulo criou seu primeiro servidor web. A tabela de classificação funcionava, mas...
+No módulo anterior, Pedro criou seu primeiro servidor web. A tabela de classificação funcionava, mas...
 
 ```
-Paulo: Olha mãe, o site do campeonato!
+Pedro: Olha mãe, o site do campeonato!
 
 Mãe: Hmm... parece uma planilha do Excel de 1995.
 
-Paulo: Mas funciona!
+Pedro: Mas funciona!
 
 Mãe: Filho, eu acesso sites bonitos todo dia.
      Isso aqui parece um documento do Word sem formatação.
 
-Paulo: ... ela tem razão.
+Pedro: ... ela tem razão.
 ```
 
-Paulo abriu o site no navegador e comparou:
+Pedro abriu o site no navegador e comparou:
 
 ```
 O QUE ELE FEZ:                    O QUE ELE QUERIA:
 ----------------                  -------------------
 Flamengo - 15 pts                 ┌─────────────────────┐
 Palmeiras - 13 pts                │  ⚽ CLASSIFICAÇÃO   │
-São Paulo - 10 pts                ├─────────────────────┤
+São Pedro - 10 pts                ├─────────────────────┤
                                   │ 1. Flamengo  15pts  │
 Texto puro, sem graça.            │ 2. Palmeiras 13pts  │
-                                  │ 3. São Paulo 10pts  │
+                                  │ 3. São Pedro 10pts  │
                                   └─────────────────────┘
                                   Bonito, profissional!
 ```
 
-Paulo precisa aprender as linguagens que constroem a parte visual da web: **HTML e CSS**.
+Pedro precisa aprender as linguagens que constroem a parte visual da web: **HTML e CSS**.
 
 ---
 
@@ -110,7 +110,7 @@ Algumas são autocontidas (sem fechamento):
 <ul>
     <li>Flamengo</li>
     <li>Palmeiras</li>
-    <li>São Paulo</li>
+    <li>São Pedro</li>
 </ul>
 
 <!-- Lista ordenada (números) -->
@@ -137,7 +137,7 @@ Algumas são autocontidas (sem fechamento):
 
 ## Tabelas em HTML
 
-Para a classificação do campeonato, Paulo precisa de tabelas:
+Para a classificação do campeonato, Pedro precisa de tabelas:
 
 ```html
 <table>
@@ -184,7 +184,7 @@ Estrutura da tabela:
 
 ## Formulários
 
-Para cadastrar times e partidas, Paulo precisa de formulários:
+Para cadastrar times e partidas, Pedro precisa de formulários:
 
 ```html
 <form action="/cadastrar" method="POST">
@@ -484,7 +484,7 @@ space-around:    | [A]   [B]   [C]  |
 
 ## Exemplo Prático: Página do Campeonato
 
-Vamos criar a página de classificação do campeonato do Paulo:
+Vamos criar a página de classificação do campeonato do Pedro:
 
 **classificacao.html:**
 ```html
@@ -552,7 +552,7 @@ Vamos criar a página de classificação do campeonato do Paulo:
                 </tr>
                 <tr>
                     <td>3</td>
-                    <td>São Paulo</td>
+                    <td>São Pedro</td>
                     <td class="pontos">10</td>
                     <td>6</td>
                     <td>3</td>
@@ -579,7 +579,7 @@ Vamos criar a página de classificação do campeonato do Paulo:
     </main>
 
     <footer class="footer">
-        <p>Sistema de Campeonato - by Paulo</p>
+        <p>Sistema de Campeonato - by Pedro</p>
     </footer>
 </body>
 </html>
@@ -978,30 +978,30 @@ Use as cores do seu time favorito!
 
 ## O Que Vem Pela Frente
 
-Paulo agora consegue criar páginas bonitas:
+Pedro agora consegue criar páginas bonitas:
 
 ```
-Paulo: Cara, agora o site tá profissional!
+Pedro: Cara, agora o site tá profissional!
        A tabela ficou linda, os cards estão show...
 
 Amigo: Mas ainda é só uma página estática, né?
        Como você atualiza os dados?
 
-Paulo: Eu mudo o HTML na mão...
+Pedro: Eu mudo o HTML na mão...
 
 Amigo: E se quiser que qualquer um cadastre um time?
 
-Paulo: Hmm... aí eu preciso de um servidor de verdade.
+Pedro: Hmm... aí eu preciso de um servidor de verdade.
        Aquele negócio de Django que vi antes!
 ```
 
-No próximo módulo, Paulo vai conhecer o **Django** - o framework que vai conectar seu Python com HTML, criando um site de verdade onde os dados são dinâmicos!
+No próximo módulo, Pedro vai conhecer o **Django** - o framework que vai conectar seu Python com HTML, criando um site de verdade onde os dados são dinâmicos!
 
 ---
 
 ## Recapitulando
 
-Paulo aprendeu a vestir suas páginas:
+Pedro aprendeu a vestir suas páginas:
 
 ```
 Módulo 11: Entendeu a web (HTTP, servidor)
@@ -1021,7 +1021,7 @@ ANTES (HTML puro):            DEPOIS (HTML + CSS):
 ------------------            --------------------
 Flamengo 15pts                ┌──────────────────┐
 Palmeiras 13pts               │   FLAMENGO       │
-São Paulo 10pts               │   ★ 15 pontos    │
+São Pedro 10pts               │   ★ 15 pontos    │
                               │   5V 0E 1D       │
                               └──────────────────┘
 ```

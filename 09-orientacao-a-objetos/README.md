@@ -1,8 +1,8 @@
 # 🎭 Módulo 09: Criando Moldes com Classes (POO)
 
-## 📖 O Problema do Paulo
+## 📖 O Problema do Pedro
 
-Paulo tinha organizado o código com funções. Mas olhou para o sistema e pensou:
+Pedro tinha organizado o código com funções. Mas olhou para o sistema e pensou:
 
 ```python
 # Criar time
@@ -25,7 +25,7 @@ mostrar_estatisticas(time1)
 
 > "E se eu pudesse criar um MOLDE de Time? Todo time criado já saberia calcular pontos, mostrar estatísticas, registrar vitórias... Tipo, definir UMA VEZ o que um time FAZ e SABE, e depois criar quantos times eu quiser!"
 
-Paulo descobriu a **Orientação a Objetos** - criar **Classes** (moldes) e **Objetos** (coisas criadas a partir do molde)!
+Pedro descobriu a **Orientação a Objetos** - criar **Classes** (moldes) e **Objetos** (coisas criadas a partir do molde)!
 
 ---
 
@@ -33,7 +33,7 @@ Paulo descobriu a **Orientação a Objetos** - criar **Classes** (moldes) e **Ob
 
 **POO (Programação Orientada a Objetos)** é uma forma de programar pensando em "coisas" do mundo real.
 
-No campeonato do Paulo temos:
+No campeonato do Pedro temos:
 - **Time**: tem nome, pontos, gols (dados) e pode calcular pontos, registrar vitória (ações)
 - **Partida**: tem times, gols, data (dados) e pode determinar vencedor, atualizar times (ações)
 - **Campeonato**: tem times, partidas (dados) e pode mostrar tabela, sortear rodadas (ações)
@@ -129,7 +129,7 @@ print(trovao.pontos)   # 3 (cada um tem seus próprios pontos!)
 
 ---
 
-## 💻 Paulo Cria a Classe Time Completa
+## 💻 Pedro Cria a Classe Time Completa
 
 ```python
 class Time:
@@ -206,7 +206,7 @@ class Time:
 # === USANDO A CLASSE ===
 
 # Criar times
-estrela = Time("Estrela Negra", "São Paulo")
+estrela = Time("Estrela Negra", "São Pedro")
 trovao = Time("Trovão FC", "Rio de Janeiro")
 
 # Registrar resultados
@@ -225,7 +225,7 @@ trovao.ficha()
 
 ---
 
-## 📋 Paulo Cria a Classe Partida
+## 📋 Pedro Cria a Classe Partida
 
 ```python
 class Partida:
@@ -287,7 +287,7 @@ print(f"{trovao.nome}: {trovao.pontos} pts")
 
 ---
 
-## 🏆 Paulo Cria a Classe Campeonato
+## 🏆 Pedro Cria a Classe Campeonato
 
 ```python
 class Campeonato:
@@ -376,7 +376,7 @@ brasileirao = Campeonato("Brasileirão 2024")
 
 # Criar e adicionar times
 times = [
-    Time("Estrela Negra", "São Paulo"),
+    Time("Estrela Negra", "São Pedro"),
     Time("Trovão FC", "Rio de Janeiro"),
     Time("Leões", "Belo Horizonte"),
     Time("Águias", "Curitiba")
@@ -417,7 +417,7 @@ brasileirao.estatisticas()
 
 ## 🧬 Herança - Reutilizando Código
 
-Paulo descobriu que pode criar classes baseadas em outras:
+Pedro descobriu que pode criar classes baseadas em outras:
 
 ```python
 class TimeBase:
@@ -596,7 +596,7 @@ class Filho(Pai):
 
 ## 🏆 Desafio do Módulo
 
-Paulo quer que você crie um **sistema completo usando POO** com:
+Pedro quer que você crie um **sistema completo usando POO** com:
 
 1. Classe `Time` com todos os atributos e métodos necessários
 2. Classe `Partida` que gerencia um jogo entre dois times
@@ -638,7 +638,7 @@ Paulo quer que você crie um **sistema completo usando POO** com:
 
 ## ➡️ Próximo Passo
 
-Paulo estava muito orgulhoso! O sistema ficou profissional com classes. Mas percebeu um problema:
+Pedro estava muito orgulhoso! O sistema ficou profissional com classes. Mas percebeu um problema:
 
 ```python
 # Rodar o programa
@@ -653,7 +653,7 @@ brasileirao.mostrar_tabela()
 
 > "Preciso SALVAR os dados em algum lugar! Quando fechar e abrir de novo, os times e pontos precisam estar lá. E também preciso tratar erros, tipo quando o usuário digita texto ao invés de número..."
 
-No próximo módulo, Paulo vai aprender a trabalhar com **Arquivos** e **Exceções**!
+No próximo módulo, Pedro vai aprender a trabalhar com **Arquivos** e **Exceções**!
 
 **[Módulo 10 - Arquivos e Exceções →](../10-arquivos-e-excecoes/README.md)**
 

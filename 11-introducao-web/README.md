@@ -1,22 +1,22 @@
 # Módulo 11: Introdução à Web
 
-## O Problema do Paulo
+## O Problema do Pedro
 
-O sistema de campeonato do Paulo ficou incrível! Ele consegue:
+O sistema de campeonato do Pedro ficou incrível! Ele consegue:
 - Cadastrar times
 - Registrar partidas
 - Calcular pontuação automaticamente
 - Salvar tudo em arquivo JSON
 - Tratar erros do usuário
 
-Mas algo incomoda Paulo...
+Mas algo incomoda Pedro...
 
 ```
-Paulo: Mãe, olha que legal! Meu sistema do campeonato!
+Pedro: Mãe, olha que legal! Meu sistema do campeonato!
 
 Mãe: Muito bom, filho! Posso ver no meu celular?
 
-Paulo: Não... você teria que instalar Python, abrir o terminal...
+Pedro: Não... você teria que instalar Python, abrir o terminal...
 
 Mãe: Ah... deixa pra lá então.
 ```
@@ -24,20 +24,20 @@ Mãe: Ah... deixa pra lá então.
 E não foi só a mãe:
 
 ```
-Paulo: Galera, criei um sistema pro nosso campeonato!
+Pedro: Galera, criei um sistema pro nosso campeonato!
 
 Amigo 1: Beleza, manda o link aí!
 
-Paulo: Não tem link... você precisa baixar Python, depois...
+Pedro: Não tem link... você precisa baixar Python, depois...
 
 Amigo 1: Só queria ver a tabela, cara...
 
 Amigo 2: Faz igual aquele site de placar que a gente usa.
 
-Paulo: Site? Hmm...
+Pedro: Site? Hmm...
 ```
 
-Paulo percebeu: **seu programa só funciona no computador dele**. E o mundo real usa a **WEB** - sites que qualquer pessoa acessa de qualquer lugar.
+Pedro percebeu: **seu programa só funciona no computador dele**. E o mundo real usa a **WEB** - sites que qualquer pessoa acessa de qualquer lugar.
 
 A pergunta que não sai da cabeça: **como transformar meu programa Python em um site?**
 
@@ -125,7 +125,7 @@ https://campeonato.com:443/times/flamengo?ano=2024#estatisticas
    └── Protocolo (https = seguro)
 ```
 
-Para o campeonato do Paulo, as URLs poderiam ser:
+Para o campeonato do Pedro, as URLs poderiam ser:
 ```
 /                    → Página inicial
 /times               → Lista de times
@@ -168,7 +168,7 @@ A lógica que roda no servidor:
 - Acessa o banco de dados
 - Aplica regras de negócio
 
-**É aqui que o Python do Paulo entra!**
+**É aqui que o Python do Pedro entra!**
 
 O código que calcula pontos, valida partidas, salva dados... tudo isso pode virar um **backend** que responde às requisições da web.
 
@@ -207,7 +207,7 @@ Robusto e completo. Vem com tudo pronto: admin, autenticação, banco de dados..
 
 **Vamos usar Django no nosso projeto final!**
 
-Django é perfeito para o sistema do Paulo porque já tem:
+Django é perfeito para o sistema do Pedro porque já tem:
 - Sistema de usuários pronto
 - Painel administrativo automático
 - ORM (forma fácil de lidar com banco de dados)
@@ -229,7 +229,7 @@ app = Flask(__name__)
 times = [
     {"nome": "Flamengo", "pontos": 15, "vitorias": 5, "empates": 0, "derrotas": 1},
     {"nome": "Palmeiras", "pontos": 13, "vitorias": 4, "empates": 1, "derrotas": 1},
-    {"nome": "São Paulo", "pontos": 10, "vitorias": 3, "empates": 1, "derrotas": 2},
+    {"nome": "São Pedro", "pontos": 10, "vitorias": 3, "empates": 1, "derrotas": 2},
 ]
 
 @app.route('/')
@@ -237,7 +237,7 @@ def home():
     """Página inicial."""
     return """
     <html>
-        <head><title>Campeonato do Paulo</title></head>
+        <head><title>Campeonato do Pedro</title></head>
         <body>
             <h1>Sistema de Campeonato</h1>
             <ul>
@@ -337,7 +337,7 @@ A resposta da API `/api/times` seria:
 [
     {"nome": "Flamengo", "pontos": 15, "vitorias": 5, "empates": 0, "derrotas": 1},
     {"nome": "Palmeiras", "pontos": 13, "vitorias": 4, "empates": 1, "derrotas": 1},
-    {"nome": "São Paulo", "pontos": 10, "vitorias": 3, "empates": 1, "derrotas": 2}
+    {"nome": "São Pedro", "pontos": 10, "vitorias": 3, "empates": 1, "derrotas": 2}
 ]
 ```
 
@@ -350,7 +350,7 @@ Isso permite que:
 
 ## De Terminal para Web: A Transformação
 
-Olha como o código do Paulo vai mudar:
+Olha como o código do Pedro vai mudar:
 
 ### Antes (Terminal)
 ```python
@@ -472,7 +472,7 @@ O conceito é o mesmo em todas: **rotas que respondem a requisições HTTP**.
 
 ## Arquitetura de um Sistema Web
 
-O campeonato do Paulo na web terá essa estrutura:
+O campeonato do Pedro na web terá essa estrutura:
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
@@ -513,7 +513,7 @@ O campeonato do Paulo na web terá essa estrutura:
 │  │  │  TABELA DE CLASSIFICAÇÃO                        │    │   │
 │  │  │  1. Flamengo ........ 15 pts                    │    │   │
 │  │  │  2. Palmeiras ....... 13 pts                    │    │   │
-│  │  │  3. São Paulo ....... 10 pts                    │    │   │
+│  │  │  3. São Pedro ....... 10 pts                    │    │   │
 │  │  └─────────────────────────────────────────────────┘    │   │
 │  └─────────────────────────────────────────────────────────┘   │
 └─────────────────────────────────────────────────────────────────┘
@@ -604,7 +604,7 @@ if __name__ == '__main__':
 
 ## O Que Vem Pela Frente
 
-Paulo agora entende como a web funciona:
+Pedro agora entende como a web funciona:
 - Cliente pede, servidor responde
 - HTTP é a língua da comunicação
 - URLs são endereços
@@ -613,18 +613,18 @@ Paulo agora entende como a web funciona:
 Mas ele ainda tem dúvidas:
 
 ```
-Paulo: Tá, entendi a lógica... mas aquela tabela HTML ficou feia.
+Pedro: Tá, entendi a lógica... mas aquela tabela HTML ficou feia.
        Como faço ela ficar bonita igual os sites de verdade?
        E esses negócios de <h1>, <table>... preciso aprender direito!
 ```
 
-No próximo módulo, Paulo vai mergulhar no **HTML e CSS** - as linguagens que constroem tudo que você vê num site!
+No próximo módulo, Pedro vai mergulhar no **HTML e CSS** - as linguagens que constroem tudo que você vê num site!
 
 ---
 
 ## Recapitulando
 
-O Paulo evoluiu de um programa local para entender a web:
+O Pedro evoluiu de um programa local para entender a web:
 
 ```
 Módulo 10: Programa Python local (terminal)
@@ -638,7 +638,7 @@ Módulo 11: Entendendo a web (HTTP, cliente-servidor)
 Módulo 12: HTML e CSS (estrutura e estilo)
 ```
 
-A transformação do sistema do Paulo:
+A transformação do sistema do Pedro:
 ```
 ANTES                           DEPOIS
 -----                           ------
@@ -646,5 +646,5 @@ python campeonato.py      →     http://campeonato.com
 print("Tabela...")        →     <table>...</table>
 input("Escolha: ")        →     <button>Clique</button>
 dados.json (local)        →     Banco de dados (servidor)
-Só Paulo usa              →     Qualquer pessoa acessa!
+Só Pedro usa              →     Qualquer pessoa acessa!
 ```

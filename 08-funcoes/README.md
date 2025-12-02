@@ -1,8 +1,8 @@
 # ⚡ Módulo 08: Organizando Código com Funções
 
-## 📖 O Problema do Paulo
+## 📖 O Problema do Pedro
 
-Paulo estava feliz com o sistema do campeonato. Mas olhou para o código e viu:
+Pedro estava feliz com o sistema do campeonato. Mas olhou para o código e viu:
 
 ```python
 # Calcular pontos do time 1
@@ -29,7 +29,7 @@ aproveitamento3 = (pontos3 / (jogos3 * 3)) * 100
 
 > "Estou copiando o MESMO código várias vezes! Se a regra mudar (tipo, vitória passar a valer 4 pontos), vou ter que mudar em 10 lugares diferentes. Preciso escrever isso UMA VEZ e usar em vários lugares..."
 
-Paulo descobriu as **FUNÇÕES** - blocos de código reutilizáveis que você define uma vez e usa quantas vezes quiser!
+Pedro descobriu as **FUNÇÕES** - blocos de código reutilizáveis que você define uma vez e usa quantas vezes quiser!
 
 ---
 
@@ -88,7 +88,7 @@ nome_da_funcao()
 def saudar(nome):
     print(f"Olá, {nome}!")
 
-saudar("Paulo")   # Olá, Paulo!
+saudar("Pedro")   # Olá, Pedro!
 saudar("Maria")   # Olá, Maria!
 ```
 
@@ -106,7 +106,7 @@ print(f"Total: {total} pontos")  # Total: 17 pontos
 
 ---
 
-## 💻 Paulo Cria Funções do Campeonato
+## 💻 Pedro Cria Funções do Campeonato
 
 ### Função para calcular pontos:
 
@@ -188,7 +188,7 @@ def criar_time(nome, cidade, fundacao):
     }
 
 # Ordem normal
-time1 = criar_time("Estrela Negra", "São Paulo", 1985)
+time1 = criar_time("Estrela Negra", "São Pedro", 1985)
 
 # Ordem diferente (usando nomes)
 time2 = criar_time(fundacao=1990, nome="Trovão FC", cidade="Rio de Janeiro")
@@ -243,7 +243,7 @@ print(f"Casa: {pts_casa}, Visitante: {pts_visit}")
 
 ---
 
-## 💻 Paulo Organiza Todo o Sistema
+## 💻 Pedro Organiza Todo o Sistema
 
 ```python
 # ======================================
@@ -372,7 +372,7 @@ mostrar_classificacao(times)
 
 ## 📚 Escopo de Variáveis
 
-Paulo aprendeu que variáveis dentro de funções são **locais**:
+Pedro aprendeu que variáveis dentro de funções são **locais**:
 
 ```python
 pontos_total = 0  # Variável GLOBAL
@@ -398,13 +398,13 @@ adicionar_pontos(10)
 print(f"Total: {pontos_total}")  # 10
 ```
 
-> **Dica do Paulo:** Evite variáveis globais! Prefira passar valores como parâmetros e retornar resultados.
+> **Dica do Pedro:** Evite variáveis globais! Prefira passar valores como parâmetros e retornar resultados.
 
 ---
 
 ## 🧪 Funções que Chamam Outras Funções
 
-Paulo descobriu que pode combinar funções:
+Pedro descobriu que pode combinar funções:
 
 ```python
 def calcular_pontos(vitorias, empates):
@@ -538,7 +538,7 @@ def adicionar(item, lista=None):  # ✅ Correto
 
 ## 🏆 Desafio do Módulo
 
-Paulo quer que você refatore o sistema do campeonato usando funções para:
+Pedro quer que você refatore o sistema do campeonato usando funções para:
 
 1. `criar_time(nome)` - Cria um dicionário de time
 2. `calcular_estatisticas(time)` - Calcula pontos, saldo, aproveitamento
@@ -580,7 +580,7 @@ Paulo quer que você refatore o sistema do campeonato usando funções para:
 
 ## ➡️ Próximo Passo
 
-Paulo estava muito feliz! O código ficou organizado com funções. Mas percebeu algo:
+Pedro estava muito feliz! O código ficou organizado com funções. Mas percebeu algo:
 
 ```python
 # Time 1
@@ -598,7 +598,7 @@ time2["pontos"] = calcular_pontos(time2["vitorias"], time2["empates"])
 
 > "E se eu pudesse criar um MOLDE de Time que já viesse com todas as funções embutidas? Tipo, todo time já saberia calcular pontos, mostrar estatísticas..."
 
-No próximo módulo, Paulo vai descobrir a **Orientação a Objetos** - criando Classes e Objetos!
+No próximo módulo, Pedro vai descobrir a **Orientação a Objetos** - criando Classes e Objetos!
 
 **[Módulo 09 - Orientação a Objetos →](../09-orientacao-a-objetos/README.md)**
 

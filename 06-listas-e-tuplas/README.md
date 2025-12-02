@@ -1,13 +1,13 @@
 # 📚 Módulo 06: Organizando os Times com Listas
 
-## 📖 O Problema do Paulo
+## 📖 O Problema do Pedro
 
-Paulo tinha conseguido processar várias partidas com os loops. Mas olhou para o código e viu isso:
+Pedro tinha conseguido processar várias partidas com os loops. Mas olhou para o código e viu isso:
 
 ```python
 time1 = "Flamengo"
 time2 = "Palmeiras"
-time3 = "São Paulo"
+time3 = "São Pedro"
 time4 = "Santos"
 time5 = "Corinthians"
 time6 = "Grêmio"
@@ -22,7 +22,7 @@ pontos3 = 11
 
 > "Mano, são 8 times! Se eu precisar de 20 times, vou criar 20 variáveis? E como eu faço pra ordenar isso por pontos? Pra mostrar quem tá em primeiro?"
 
-Paulo precisava de uma forma de guardar **VÁRIOS valores em UMA ÚNICA variável**. Foi quando descobriu as **LISTAS**!
+Pedro precisava de uma forma de guardar **VÁRIOS valores em UMA ÚNICA variável**. Foi quando descobriu as **LISTAS**!
 
 ---
 
@@ -36,7 +36,7 @@ Uma **lista** é como uma tabela de uma coluna onde você guarda vários valores
 ├────────────────────────┤
 │ 0: "Flamengo"          │
 │ 1: "Palmeiras"         │
-│ 2: "São Paulo"         │
+│ 2: "São Pedro"         │
 │ 3: "Santos"            │
 │ 4: "Corinthians"       │
 └────────────────────────┘
@@ -48,10 +48,10 @@ Uma **lista** é como uma tabela de uma coluna onde você guarda vários valores
 # Antes (ruim! 😫)
 time1 = "Flamengo"
 time2 = "Palmeiras"
-time3 = "São Paulo"
+time3 = "São Pedro"
 
 # Depois (bom! 😊)
-times = ["Flamengo", "Palmeiras", "São Paulo"]
+times = ["Flamengo", "Palmeiras", "São Pedro"]
 ```
 
 **Uma única variável guardando TODOS os times!**
@@ -61,7 +61,7 @@ times = ["Flamengo", "Palmeiras", "São Paulo"]
 ## 🎯 Criando Listas
 
 ```python
-# Lista vazia (Paulo ainda vai cadastrar os times)
+# Lista vazia (Pedro ainda vai cadastrar os times)
 times = []
 
 # Lista de times
@@ -100,7 +100,7 @@ print(times[-1])  # Águias (último)
 print(times[-2])  # Leões (penúltimo)
 ```
 
-### Paulo mostra o líder e o lanterna:
+### Pedro mostra o líder e o lanterna:
 
 ```python
 times = ["Estrela Negra", "Trovão FC", "Leões", "Águias"]
@@ -114,7 +114,7 @@ print(f"😢 Lanterna: {times[-1]}")
 
 ## ✂️ Fatiamento (Slicing)
 
-Paulo pode pegar "pedaços" da lista:
+Pedro pode pegar "pedaços" da lista:
 
 ```python
 times = ["Estrela Negra", "Trovão FC", "Leões", "Águias", "Falcões", "Tubarões"]
@@ -172,7 +172,7 @@ times.insert(1, "Novo Time")
 print(times)  # ['Estrela Negra', 'Novo Time', 'Trovão FC', 'Leões']
 ```
 
-### Paulo cadastra times:
+### Pedro cadastra times:
 
 ```python
 times = []
@@ -281,7 +281,7 @@ for posicao, time in enumerate(times, start=1):
 
 ---
 
-## 💻 Paulo Cria o Sistema de Classificação
+## 💻 Pedro Cria o Sistema de Classificação
 
 ```python
 # ======================================
@@ -332,7 +332,7 @@ print(f"   Média de pontos: {sum(pontos) / len(pontos):.1f}")
 
 ## 🔒 Tuplas - Listas que Não Mudam
 
-Paulo descobriu que algumas coisas **não devem mudar**. Para isso existe a **TUPLA**:
+Pedro descobriu que algumas coisas **não devem mudar**. Para isso existe a **TUPLA**:
 
 ```python
 # Tupla = lista imutável (usa parênteses)
@@ -375,7 +375,7 @@ times.append("Leões")  # ✅ OK, lista pode mudar
 
 ---
 
-## 📊 Paulo Cria o Simulador Completo
+## 📊 Pedro Cria o Simulador Completo
 
 ```python
 # ======================================
@@ -542,7 +542,7 @@ for time in times:
 
 ## 🏆 Desafio do Módulo
 
-Paulo quer que você crie um **sistema de cadastro e classificação** que:
+Pedro quer que você crie um **sistema de cadastro e classificação** que:
 
 1. Pergunte quantos times terá o campeonato
 2. Cadastre o nome de cada time
@@ -602,7 +602,7 @@ Pontos: 15
 
 ## ➡️ Próximo Passo
 
-Paulo conseguiu organizar os times em listas! Mas percebeu um problema:
+Pedro conseguiu organizar os times em listas! Mas percebeu um problema:
 
 ```python
 times = ["Estrela Negra", "Trovão FC", "Leões"]
@@ -620,7 +620,7 @@ print(f"Gols: {gols[indice]}")
 
 > "Preciso de um jeito de guardar TODOS os dados de um time JUNTO, com etiquetas. Tipo: nome='Trovão FC', pontos=15, gols=18..."
 
-No próximo módulo, Paulo vai descobrir os **DICIONÁRIOS**!
+No próximo módulo, Pedro vai descobrir os **DICIONÁRIOS**!
 
 **[Módulo 07 - Dicionários e Conjuntos →](../07-dicionarios-e-conjuntos/README.md)**
 

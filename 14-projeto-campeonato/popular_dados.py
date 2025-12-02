@@ -37,19 +37,19 @@ def popular_times():
         },
         {
             "nome": "Palmeiras",
-            "cidade": "São Paulo",
+            "cidade": "São Pedro",
             "estadio": "Allianz Parque",
             "fundacao": 1914
         },
         {
-            "nome": "São Paulo",
-            "cidade": "São Paulo",
+            "nome": "São Pedro",
+            "cidade": "São Pedro",
             "estadio": "Morumbi",
             "fundacao": 1930
         },
         {
             "nome": "Corinthians",
-            "cidade": "São Paulo",
+            "cidade": "São Pedro",
             "estadio": "Neo Química Arena",
             "fundacao": 1910
         },

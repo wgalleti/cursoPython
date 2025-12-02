@@ -119,5 +119,3 @@ Programar é como aprender um idioma: no começo parece difícil, mas com práti
 ---
 
 **"O único jeito de aprender a programar é programando!"** 💻
-
-Criado com ❤️ para adolescentes curiosos sobre programação.

@@ -1,19 +1,19 @@
 # 🚀 Módulo 00: O Início da Jornada
 
-## 📖 A História do Paulo
+## 📖 A História do Pedro
 
-Paulo voltou pra casa pensando naquela bagunça toda do Seu Jorge. Papéis por todo lado, uma planilha do Excel que travava, anotações perdidas...
+Pedro voltou pra casa pensando naquela bagunça toda do Seu Jorge. Papéis por todo lado, uma planilha do Excel que travava, anotações perdidas...
 
 > "Mano, em pleno 2025 e o cara anotando gol em papel? Deve ter um jeito melhor!"
 
-Paulo abriu o computador e começou a pesquisar. Descobriu que podia criar um **programa de computador** para resolver esse problema. Um sistema que:
+Pedro abriu o computador e começou a pesquisar. Descobriu que podia criar um **programa de computador** para resolver esse problema. Um sistema que:
 
 - Guardasse os times automaticamente
 - Calculasse os pontos sozinho
 - Nunca perdesse os dados
 - Qualquer um pudesse acessar
 
-Mas tinha um problema: **Paulo não sabia programar**.
+Mas tinha um problema: **Pedro não sabia programar**.
 
 > "Beleza... então vou aprender!"
 
@@ -45,7 +45,7 @@ Computadores são assim: **MUITO burros, mas MUITO rápidos**. Eles fazem exatam
 
 ## 🐍 Por que Python?
 
-Paulo pesquisou e descobriu várias **linguagens de programação**. É tipo idiomas - inglês, português, espanhol - mas para falar com computadores.
+Pedro pesquisou e descobriu várias **linguagens de programação**. É tipo idiomas - inglês, português, espanhol - mas para falar com computadores.
 
 Ele escolheu **Python** porque:
 
@@ -95,7 +95,7 @@ Viu a diferença? Python é **muito mais simples**! Por isso é perfeito pra com
 
 ## 💻 Configurando o Ambiente (Windows)
 
-Paulo precisava instalar as ferramentas. Vamos fazer igual:
+Pedro precisava instalar as ferramentas. Vamos fazer igual:
 
 ### Passo 1: Baixar o Python
 
@@ -133,9 +133,9 @@ O VS Code é onde vamos escrever o código. É tipo o Word, mas para programador
 
 ---
 
-## 🎯 Primeiro Programa do Paulo
+## 🎯 Primeiro Programa do Pedro
 
-Paulo estava animado. Hora de escrever o primeiro código!
+Pedro estava animado. Hora de escrever o primeiro código!
 
 ### Criando o arquivo
 
@@ -151,7 +151,7 @@ Paulo estava animado. Hora de escrever o primeiro código!
 # Isso aqui é um comentário - o Python ignora
 
 print("Fala, galera!")
-print("Meu nome é Paulo")
+print("Meu nome é Pedro")
 print("E eu vou criar um sistema de campeonato!")
 print("⚽ Bora codar! ⚽")
 ```
@@ -165,18 +165,18 @@ print("⚽ Bora codar! ⚽")
 **Saída:**
 ```
 Fala, galera!
-Meu nome é Paulo
+Meu nome é Pedro
 E eu vou criar um sistema de campeonato!
 ⚽ Bora codar! ⚽
 ```
 
-**FUNCIONOU!** Paulo acabou de escrever seu primeiro programa! 🎉
+**FUNCIONOU!** Pedro acabou de escrever seu primeiro programa! 🎉
 
 ---
 
 ## 🧪 Experimentando
 
-Paulo ficou curioso e começou a testar coisas:
+Pedro ficou curioso e começou a testar coisas:
 
 ### Fazendo contas
 
@@ -212,7 +212,7 @@ print("Salve,", nome, "! Bora aprender Python!")
 
 ---
 
-## 📝 O que o Paulo aprendeu
+## 📝 O que o Pedro aprendeu
 
 - **print()** → Mostra algo na tela
 - **#** → Comentário (Python ignora)
@@ -223,7 +223,7 @@ print("Salve,", nome, "! Bora aprender Python!")
 
 ## 🏆 Desafio do Módulo
 
-Paulo quer que você faça um programa que:
+Pedro quer que você faça um programa que:
 
 1. Mostre seu nome
 2. Mostre sua idade
@@ -266,11 +266,11 @@ Antes de ir pro próximo módulo, confirme:
 
 ## ➡️ Próximo Passo
 
-Paulo conseguiu fazer o computador mostrar mensagens e fazer contas. Mas ele percebeu um problema:
+Pedro conseguiu fazer o computador mostrar mensagens e fazer contas. Mas ele percebeu um problema:
 
 > "Legal, mas como eu vou organizar tudo isso? Preciso pensar COMO o sistema vai funcionar antes de sair codando..."
 
-No próximo módulo, Paulo vai aprender a **pensar como um programador**.
+No próximo módulo, Pedro vai aprender a **pensar como um programador**.
 
 **[Módulo 01 - Pensando Como Programador →](../01-logica-e-algoritmos/README.md)**
 

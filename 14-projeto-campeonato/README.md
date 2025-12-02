@@ -2,7 +2,7 @@
 
 ## A Hora da Verdade
 
-Paulo chegou longe. Do menino que viu um campeonato sendo gerenciado em papel, ele agora domina:
+Pedro chegou longe. Do menino que viu um campeonato sendo gerenciado em papel, ele agora domina:
 
 - Lógica de programação
 - Estruturas de dados (listas, dicionários, classes)
@@ -14,12 +14,12 @@ Paulo chegou longe. Do menino que viu um campeonato sendo gerenciado em papel, e
 Agora é hora de juntar tudo e criar o **sistema completo** que ele sonhou desde o início.
 
 ```
-Paulo: Tá na hora. Vou criar o sistema de verdade!
+Pedro: Tá na hora. Vou criar o sistema de verdade!
        Não só times, mas PARTIDAS, RODADAS, tudo!
 
 Mãe: E o que vai ter nesse sistema?
 
-Paulo: Deixa eu fazer uma lista...
+Pedro: Deixa eu fazer uma lista...
 ```
 
 ---
@@ -138,7 +138,7 @@ INSTALLED_APPS = [
 
 # Configure idioma e fuso horário
 LANGUAGE_CODE = 'pt-br'
-TIME_ZONE = 'America/Sao_Paulo'
+TIME_ZONE = 'America/Sao_Pedro'
 
 # Configure arquivos estáticos e media
 import os
@@ -1132,9 +1132,9 @@ def criar_times():
     """Cria times de exemplo."""
     times_data = [
         {'nome': 'Flamengo', 'cidade': 'Rio de Janeiro', 'estadio': 'Maracana', 'fundacao': 1895},
-        {'nome': 'Palmeiras', 'cidade': 'Sao Paulo', 'estadio': 'Allianz Parque', 'fundacao': 1914},
-        {'nome': 'Sao Paulo', 'cidade': 'Sao Paulo', 'estadio': 'Morumbi', 'fundacao': 1930},
-        {'nome': 'Corinthians', 'cidade': 'Sao Paulo', 'estadio': 'Neo Quimica Arena', 'fundacao': 1910},
+        {'nome': 'Palmeiras', 'cidade': 'Sao Pedro', 'estadio': 'Allianz Parque', 'fundacao': 1914},
+        {'nome': 'Sao Pedro', 'cidade': 'Sao Pedro', 'estadio': 'Morumbi', 'fundacao': 1930},
+        {'nome': 'Corinthians', 'cidade': 'Sao Pedro', 'estadio': 'Neo Quimica Arena', 'fundacao': 1910},
         {'nome': 'Atletico-MG', 'cidade': 'Belo Horizonte', 'estadio': 'Mineirao', 'fundacao': 1908},
         {'nome': 'Internacional', 'cidade': 'Porto Alegre', 'estadio': 'Beira-Rio', 'fundacao': 1909},
         {'nome': 'Fluminense', 'cidade': 'Rio de Janeiro', 'estadio': 'Maracana', 'fundacao': 1902},
@@ -1160,20 +1160,20 @@ def criar_partidas():
     # Resultados das rodadas (time_casa, time_visitante, gols_casa, gols_visitante)
     rodada1 = [
         (0, 1, 2, 1),  # Flamengo 2x1 Palmeiras
-        (2, 3, 1, 1),  # Sao Paulo 1x1 Corinthians
+        (2, 3, 1, 1),  # Sao Pedro 1x1 Corinthians
         (4, 5, 3, 0),  # Atletico-MG 3x0 Internacional
         (6, 7, 2, 2),  # Fluminense 2x2 Gremio
     ]
 
     rodada2 = [
-        (1, 2, 2, 0),  # Palmeiras 2x0 Sao Paulo
+        (1, 2, 2, 0),  # Palmeiras 2x0 Sao Pedro
         (3, 4, 1, 2),  # Corinthians 1x2 Atletico-MG
         (5, 6, 0, 1),  # Internacional 0x1 Fluminense
         (7, 0, 1, 3),  # Gremio 1x3 Flamengo
     ]
 
     rodada3 = [
-        (0, 2, 0, 0),  # Flamengo x Sao Paulo (nao jogada)
+        (0, 2, 0, 0),  # Flamengo x Sao Pedro (nao jogada)
         (1, 3, 0, 0),  # Palmeiras x Corinthians (nao jogada)
         (4, 6, 0, 0),  # Atletico x Fluminense (nao jogada)
         (5, 7, 0, 0),  # Internacional x Gremio (nao jogada)
@@ -1253,7 +1253,7 @@ python popular_dados.py
 
 ## O Sistema Completo!
 
-Paulo finalmente conseguiu! Seu sistema tem:
+Pedro finalmente conseguiu! Seu sistema tem:
 
 - **8 times** cadastrados
 - **Partidas** organizadas por rodadas
@@ -1263,12 +1263,12 @@ Paulo finalmente conseguiu! Seu sistema tem:
 - **Admin** para gerenciar tudo
 
 ```
-Paulo: Mae! Vem ver! O site do campeonato ta pronto!
+Pedro: Mae! Vem ver! O site do campeonato ta pronto!
 
 Mae: Deixa eu ver... nossa, que bonito!
      E posso acessar do celular?
 
-Paulo: Pode! E de qualquer computador!
+Pedro: Pode! E de qualquer computador!
        E quando eu registrar um resultado,
        a tabela atualiza sozinha!
 
@@ -1279,7 +1279,7 @@ Mae: Parabens, filho! Voce realmente aprendeu a programar!
 
 ## Recapitulando a Jornada
 
-De onde Paulo saiu ate onde chegou:
+De onde Pedro saiu ate onde chegou:
 
 ```
 Modulo 00: Introducao (por que programar?)
@@ -1316,7 +1316,7 @@ Modulo 14: PROJETO FINAL!
 
 ## Proximos Desafios
 
-Paulo pode continuar evoluindo o sistema:
+Pedro pode continuar evoluindo o sistema:
 
 ### Nivel 1: Artilharia
 Adicione um model `Jogador` e registre quem fez os gols.

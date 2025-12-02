@@ -192,9 +192,9 @@ from datetime import datetime, timedelta
 def popular_times():
     times_data = [
         {"nome": "Flamengo", "cidade": "Rio de Janeiro", "estadio": "Maracanã", "fundacao": 1895},
-        {"nome": "Palmeiras", "cidade": "São Paulo", "estadio": "Allianz Parque", "fundacao": 1914},
-        {"nome": "São Paulo", "cidade": "São Paulo", "estadio": "Morumbi", "fundacao": 1930},
-        {"nome": "Corinthians", "cidade": "São Paulo", "estadio": "Neo Química Arena", "fundacao": 1910},
+        {"nome": "Palmeiras", "cidade": "São Pedro", "estadio": "Allianz Parque", "fundacao": 1914},
+        {"nome": "São Pedro", "cidade": "São Pedro", "estadio": "Morumbi", "fundacao": 1930},
+        {"nome": "Corinthians", "cidade": "São Pedro", "estadio": "Neo Química Arena", "fundacao": 1910},
         {"nome": "Atlético Mineiro", "cidade": "Belo Horizonte", "estadio": "Mineirão", "fundacao": 1908},
         {"nome": "Internacional", "cidade": "Porto Alegre", "estadio": "Beira-Rio", "fundacao": 1909},
         {"nome": "Fluminense", "cidade": "Rio de Janeiro", "estadio": "Maracanã", "fundacao": 1902},

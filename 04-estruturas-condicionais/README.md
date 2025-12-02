@@ -1,8 +1,8 @@
 # 🚦 Módulo 04: Tomando Decisões
 
-## 📖 O Problema do Paulo
+## 📖 O Problema do Pedro
 
-Paulo já conseguia calcular, mas tinha um problema:
+Pedro já conseguia calcular, mas tinha um problema:
 
 ```python
 gols_casa = 3
@@ -16,7 +16,7 @@ casa_venceu = gols_casa > gols_visitante  # True
 
 > "Preciso que o programa tome DECISÕES! Se casa venceu, dar 3 pontos. Se empatou, dar 1. Se perdeu, dar 0..."
 
-Paulo descobriu as **estruturas condicionais**: if, elif, else!
+Pedro descobriu as **estruturas condicionais**: if, elif, else!
 
 ---
 
@@ -64,7 +64,7 @@ else:
 
 ## 🎯 IF-ELIF-ELSE (Múltiplas Condições)
 
-Paulo precisava de três opções: vitória, empate ou derrota.
+Pedro precisava de três opções: vitória, empate ou derrota.
 
 **elif** = "else if" = "senão se"
 
@@ -96,7 +96,7 @@ Pontos: Casa 1 | Visitante 1
 
 ---
 
-## 💻 Paulo Cria o Registrador de Partidas
+## 💻 Pedro Cria o Registrador de Partidas
 
 ```python
 # ======================================
@@ -171,7 +171,7 @@ Gols do Palmeiras: 1
 
 ## 🔗 Condições Compostas
 
-Paulo precisou verificar múltiplas condições juntas:
+Pedro precisou verificar múltiplas condições juntas:
 
 ```python
 pontos = 20
@@ -201,7 +201,7 @@ if not rebaixado:
 
 ## 🎭 Condições Aninhadas (if dentro de if)
 
-Às vezes Paulo precisava de verificações dentro de verificações:
+Às vezes Pedro precisava de verificações dentro de verificações:
 
 ```python
 pontos = 25
@@ -226,7 +226,7 @@ else:
 
 ---
 
-## 📊 Paulo Cria o Classificador
+## 📊 Pedro Cria o Classificador
 
 ```python
 # ======================================
@@ -367,7 +367,7 @@ if True:
 
 ## 🏆 Desafio do Módulo
 
-Paulo quer que você crie um **sistema completo de registro de partida** que:
+Pedro quer que você crie um **sistema completo de registro de partida** que:
 
 1. Peça os dois times e os gols de cada um
 2. Determine o vencedor (ou empate)
@@ -379,7 +379,7 @@ Paulo quer que você crie um **sistema completo de registro de partida** que:
 
 **Exemplo de saída:**
 ```
-⚽ Santos 5 x 1 São Paulo
+⚽ Santos 5 x 1 São Pedro
 🔥 GOLEADA!
 🏆 Vencedor: Santos (+3 pontos)
 📊 Total de gols: 6
@@ -413,7 +413,7 @@ Paulo quer que você crie um **sistema completo de registro de partida** que:
 
 ## ➡️ Próximo Passo
 
-Paulo conseguiu fazer o programa decidir quem ganhou! Mas percebeu outro problema:
+Pedro conseguiu fazer o programa decidir quem ganhou! Mas percebeu outro problema:
 
 ```python
 # Partida 1
@@ -430,7 +430,7 @@ if gols_casa3 > gols_visitante3:
 
 > "Mano, não vou ficar copiando esse código 100 vezes! Tem que ter um jeito de REPETIR isso automaticamente..."
 
-No próximo módulo, Paulo vai aprender as **estruturas de repetição** (for e while)!
+No próximo módulo, Pedro vai aprender as **estruturas de repetição** (for e while)!
 
 **[Módulo 05 - Repetindo Tarefas →](../05-estruturas-de-repeticao/README.md)**
 

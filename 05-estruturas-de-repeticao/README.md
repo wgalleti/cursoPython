@@ -1,8 +1,8 @@
 # 🔁 Módulo 05: Repetindo Tarefas Automaticamente
 
-## 📖 O Problema do Paulo
+## 📖 O Problema do Pedro
 
-Paulo tinha conseguido registrar uma partida. Mas o campeonato tem 8 times e várias rodadas!
+Pedro tinha conseguido registrar uma partida. Mas o campeonato tem 8 times e várias rodadas!
 
 ```python
 # Partida 1
@@ -24,7 +24,7 @@ if gols_casa2 == gols_visitante2:
 
 > "Não vou copiar esse código 28 vezes! Tem que ter um jeito de fazer o computador REPETIR isso sozinho..."
 
-Paulo descobriu as **estruturas de repetição**: for e while!
+Pedro descobriu as **estruturas de repetição**: for e while!
 
 ---
 
@@ -49,7 +49,7 @@ Repetição 4
 
 > ⚠️ **Python conta do ZERO!** `range(5)` vai de 0 a 4.
 
-### Paulo registra 3 partidas:
+### Pedro registra 3 partidas:
 
 ```python
 print("⚽ REGISTRO DE PARTIDAS")
@@ -96,7 +96,7 @@ for i in range(5, 0, -1):
     print(i)  # 5, 4, 3, 2, 1
 ```
 
-### Paulo mostra rodadas:
+### Pedro mostra rodadas:
 
 ```python
 print("🏆 RODADAS DO CAMPEONATO")
@@ -121,7 +121,7 @@ while partidas_registradas < 3:
 print("Registro completo!")
 ```
 
-### Paulo cria menu interativo:
+### Pedro cria menu interativo:
 
 ```python
 opcao = ""
@@ -157,12 +157,12 @@ while opcao != "0":
 
 ```python
 # Procurando um time específico
-times = ["Flamengo", "Palmeiras", "São Paulo", "Santos", "Corinthians"]
+times = ["Flamengo", "Palmeiras", "São Pedro", "Santos", "Corinthians"]
 
 for time in times:
     print(f"Verificando {time}...")
-    if time == "São Paulo":
-        print("✅ Encontrei o São Paulo!")
+    if time == "São Pedro":
+        print("✅ Encontrei o São Pedro!")
         break  # Para aqui, não precisa ver o resto
 
 print("Busca finalizada!")
@@ -183,7 +183,7 @@ for pontos in pontos_times:
 
 ---
 
-## 💻 Paulo Cria o Simulador de Rodada
+## 💻 Pedro Cria o Simulador de Rodada
 
 ```python
 # ======================================
@@ -238,7 +238,7 @@ print(f"Média de gols por jogo: {total_gols / partidas_por_rodada:.1f}")
 
 ## 🔃 Loops Aninhados
 
-Paulo percebeu que às vezes precisa de loop dentro de loop:
+Pedro percebeu que às vezes precisa de loop dentro de loop:
 
 ```python
 # Simular todas as rodadas
@@ -277,7 +277,7 @@ print("\n🏁 Campeonato finalizado!")
 
 ---
 
-## 📊 Paulo Cria Tabela de Pontuação
+## 📊 Pedro Cria Tabela de Pontuação
 
 ```python
 # ======================================
@@ -412,7 +412,7 @@ for i in range(10):
 
 ## 🏆 Desafio do Módulo
 
-Paulo quer que você crie um **sistema completo de registro de rodada** que:
+Pedro quer que você crie um **sistema completo de registro de rodada** que:
 
 1. Pergunte quantas partidas tem na rodada
 2. Para CADA partida:
@@ -454,12 +454,12 @@ Paulo quer que você crie um **sistema completo de registro de rodada** que:
 
 ## ➡️ Próximo Passo
 
-Paulo agora conseguia processar várias partidas! Mas percebeu um problema:
+Pedro agora conseguia processar várias partidas! Mas percebeu um problema:
 
 ```python
 time1 = "Flamengo"
 time2 = "Palmeiras"
-time3 = "São Paulo"
+time3 = "São Pedro"
 time4 = "Santos"
 time5 = "Corinthians"
 time6 = "Grêmio"
@@ -473,7 +473,7 @@ time8 = "Atlético-MG"
 
 > "Preciso de um jeito de guardar VÁRIOS valores em UMA ÚNICA variável..."
 
-No próximo módulo, Paulo vai descobrir as **LISTAS**!
+No próximo módulo, Pedro vai descobrir as **LISTAS**!
 
 **[Módulo 06 - Organizando com Listas →](../06-listas-e-tuplas/README.md)**
 

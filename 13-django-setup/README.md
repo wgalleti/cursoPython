@@ -1,28 +1,28 @@
 # Módulo 13: Django - O Framework Web Python
 
-## O Problema do Paulo
+## O Problema do Pedro
 
-Paulo agora sabe criar páginas bonitas com HTML e CSS. Mas tem um problema sério:
+Pedro agora sabe criar páginas bonitas com HTML e CSS. Mas tem um problema sério:
 
 ```
-Paulo: Cadastrei mais um time no campeonato!
+Pedro: Cadastrei mais um time no campeonato!
 
 Amigo: Legal, deixa eu ver no site...
 
-Paulo: Peraí, preciso editar o HTML, adicionar uma nova
+Pedro: Peraí, preciso editar o HTML, adicionar uma nova
        linha na tabela, atualizar os pontos...
 
 Amigo: Toda vez que muda algo você edita o HTML na mão?
 
-Paulo: É...
+Pedro: É...
 
 Amigo: E se tiver 50 times? 200 partidas?
        Você vai editar manualmente tudo isso?
 
-Paulo: ... não tinha pensado nisso.
+Pedro: ... não tinha pensado nisso.
 ```
 
-O problema é claro: **páginas HTML estáticas não funcionam para dados que mudam**. Paulo precisa de algo que:
+O problema é claro: **páginas HTML estáticas não funcionam para dados que mudam**. Pedro precisa de algo que:
 
 1. Guarde os dados num banco de dados
 2. Gere o HTML automaticamente a partir dos dados
@@ -203,7 +203,7 @@ Também configure o idioma e fuso horário:
 
 ```python
 LANGUAGE_CODE = 'pt-br'
-TIME_ZONE = 'America/Sao_Paulo'
+TIME_ZONE = 'America/Sao_Pedro'
 ```
 
 ---
@@ -557,7 +557,7 @@ times/
     </main>
 
     <footer class="footer">
-        <p>Sistema de Campeonato - by Paulo</p>
+        <p>Sistema de Campeonato - by Pedro</p>
     </footer>
 </body>
 </html>
@@ -1006,28 +1006,28 @@ Configure um projeto Django completo:
 
 ## O Que Vem Pela Frente
 
-Paulo agora tem um sistema web funcionando:
+Pedro agora tem um sistema web funcionando:
 
 ```
-Paulo: Mãe, vem ver! Agora é um site DE VERDADE!
+Pedro: Mãe, vem ver! Agora é um site DE VERDADE!
 
 Mãe: Deixa eu acessar... nossa, tem até login!
 
-Paulo: E olha, cadastro os times pelo painel admin.
+Pedro: E olha, cadastro os times pelo painel admin.
        A classificação atualiza automaticamente!
 
 Mãe: Mas e as partidas? Quero ver os jogos.
 
-Paulo: Hmm... ainda não tem. Preciso adicionar!
+Pedro: Hmm... ainda não tem. Preciso adicionar!
 ```
 
-No próximo módulo, Paulo vai completar o **Projeto Final** - adicionando partidas, registro de resultados e tudo que falta para o sistema ficar completo!
+No próximo módulo, Pedro vai completar o **Projeto Final** - adicionando partidas, registro de resultados e tudo que falta para o sistema ficar completo!
 
 ---
 
 ## Recapitulando
 
-A jornada do Paulo na web:
+A jornada do Pedro na web:
 
 ```
 Módulo 11: Entendeu a web (HTTP, cliente-servidor)
