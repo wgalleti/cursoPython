@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flamengo - Campeonato 2024</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                fontFamily: {
+                    sans: ['Inter', 'system-ui', 'sans-serif'],
+                },
+                colors: {
+                    primary: {
+                        50: '#eef2ff', 100: '#e0e7ff', 200: '#c7d2fe', 300: '#a5b4fc',
+                        400: '#818cf8', 500: '#6366f1', 600: '#4f46e5', 700: '#4338ca',
+                        800: '#3730a3', 900: '#312e81',
+                    },
+                    secondary: {
+                        50: '#f8fafc', 100: '#f1f5f9', 200: '#e2e8f0', 300: '#cbd5e1',
+                        400: '#94a3b8', 500: '#64748b', 600: '#475569', 700: '#334155',
+                        800: '#1e293b', 900: '#0f172a',
+                    },
+                    success: { 50: '#f0fdf4', 100: '#dcfce7', 500: '#22c55e', 600: '#16a34a' },
+                    warning: { 50: '#fffbeb', 100: '#fef3c7', 500: '#f59e0b', 600: '#d97706' },
+                    danger: { 50: '#fef2f2', 100: '#fee2e2', 500: '#ef4444', 600: '#dc2626' },
+                },
+                animation: {
+                    'fade-in': 'fadeIn 0.5s ease-out',
+                    'fade-in-up': 'fadeInUp 0.5s ease-out',
+                    'scale-in': 'scaleIn 0.3s ease-out',
+                    'float': 'float 3s ease-in-out infinite',
+                    'pulse-soft': 'pulseSoft 2s ease-in-out infinite',
+                    'shimmer': 'shimmer 2s linear infinite',
+                    'bounce-soft': 'bounceSoft 2s ease-in-out infinite',
+                },
+                keyframes: {
+                    fadeIn: {
+                        '0%': { opacity: '0' },
+                        '100%': { opacity: '1' },
+                    },
+                    fadeInUp: {
+                        '0%': { opacity: '0', transform: 'translateY(20px)' },
+                        '100%': { opacity: '1', transform: 'translateY(0)' },
+                    },
+                    scaleIn: {
+                        '0%': { opacity: '0', transform: 'scale(0.9)' },
+                        '100%': { opacity: '1', transform: 'scale(1)' },
+                    },
+                    float: {
+                        '0%, 100%': { transform: 'translateY(0)' },
+                        '50%': { transform: 'translateY(-10px)' },
+                    },
+                    pulseSoft: {
+                        '0%, 100%': { opacity: '1' },
+                        '50%': { opacity: '0.7' },
+                    },
+                    shimmer: {
+                        '0%': { backgroundPosition: '-200% 0' },
+                        '100%': { backgroundPosition: '200% 0' },
+                    },
+                    bounceSoft: {
+                        '0%, 100%': { transform: 'translateY(0)' },
+                        '50%': { transform: 'translateY(-5px)' },
+                    },
+                }
+            }
+        }
+    }
+    </script>
+
+    <style>
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #6366f1, #8b5cf6);
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, #4f46e5, #7c3aed);
+        }
+
+        /* Glassmorphism */
+        .glass {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        /* Hero gradient animation */
+        .hero-gradient {
+            background: linear-gradient(135deg, #dc2626, #991b1b, #7f1d1d);
+            background-size: 200% 200%;
+            animation: gradientShift 8s ease infinite;
+        }
+        @keyframes gradientShift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        /* Stat card hover */
+        .stat-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .stat-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Match row hover */
+        .match-row {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .match-row:hover {
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.05), rgba(139, 92, 246, 0.05));
+            transform: translateX(8px);
+        }
+
+        /* Result badge animation */
+        .result-badge {
+            transition: all 0.3s ease;
+        }
+        .match-row:hover .result-badge {
+            transform: scale(1.15);
+        }
+
+        /* Progress bar animation */
+        .progress-bar {
+            position: relative;
+            overflow: hidden;
+        }
+        .progress-bar::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            animation: shimmer 2s infinite;
+        }
+
+        /* Button shine effect */
+        .btn-shine {
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-shine::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s ease;
+        }
+        .btn-shine:hover::before {
+            left: 100%;
+        }
+
+        /* Form indicator animation */
+        .form-indicator {
+            transition: all 0.3s ease;
+        }
+        .form-indicator:hover {
+            transform: scale(1.2);
+        }
+
+        /* Next match card glow */
+        .next-match-card {
+            position: relative;
+        }
+        .next-match-card::before {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            background: linear-gradient(135deg, #f59e0b, #f97316, #f59e0b);
+            border-radius: 1rem;
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        .next-match-card:hover::before {
+            opacity: 1;
+        }
+
+        /* Staggered animation */
+        .stagger-1 { animation-delay: 0.1s; }
+        .stagger-2 { animation-delay: 0.2s; }
+        .stagger-3 { animation-delay: 0.3s; }
+        .stagger-4 { animation-delay: 0.4s; }
+
+        /* Scorer row hover */
+        .scorer-row {
+            transition: all 0.3s ease;
+        }
+        .scorer-row:hover {
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.05), rgba(139, 92, 246, 0.05));
+        }
+        .scorer-row:hover .scorer-badge {
+            transform: scale(1.1);
+        }
+        .scorer-badge {
+            transition: all 0.3s ease;
+        }
+
+        /* Team badge float */
+        .team-badge-float {
+            animation: float 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-secondary-50 via-white to-primary-50/30 min-h-screen font-sans">
+
+    <!-- NAVEGACAO -->
+    <nav class="glass sticky top-0 z-50 shadow-lg shadow-secondary-200/50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center gap-3 text-xl font-bold text-primary-600 hover:text-primary-700 transition-all duration-300 group">
+                    <div class="w-10 h-10 bg-gradient-to-br from-primary-500 to-purple-600 rounded-xl flex items-center justify-center shadow-lg shadow-primary-500/30 group-hover:shadow-primary-500/50 transition-all duration-300 group-hover:scale-110">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <path d="M12 2 L12 12 L17 17" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <span class="bg-gradient-to-r from-primary-600 to-purple-600 bg-clip-text text-transparent">Campeonato</span>
+                </a>
+
+                <div class="hidden md:flex items-center gap-1">
+                    <a href="index.html" class="px-4 py-2 text-secondary-600 hover:text-primary-600 hover:bg-primary-50 font-medium transition-all duration-300 rounded-lg">Inicio</a>
+                    <a href="times.html" class="px-4 py-2 text-secondary-600 hover:text-primary-600 hover:bg-primary-50 font-medium transition-all duration-300 rounded-lg">Times</a>
+                    <a href="partidas.html" class="px-4 py-2 text-secondary-600 hover:text-primary-600 hover:bg-primary-50 font-medium transition-all duration-300 rounded-lg">Partidas</a>
+                    <a href="#" class="ml-2 bg-gradient-to-r from-primary-500 to-purple-600 hover:from-primary-600 hover:to-purple-700 text-white px-5 py-2 rounded-xl font-medium transition-all duration-300 shadow-lg shadow-primary-500/30 hover:shadow-primary-500/50 hover:scale-105 btn-shine">Admin</a>
+                </div>
+
+                <button id="mobile-menu-btn" class="md:hidden p-2 text-secondary-600 hover:text-primary-600 hover:bg-primary-50 rounded-lg transition-all duration-300">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div id="mobile-menu" class="hidden md:hidden pb-4 space-y-1">
+                <a href="index.html" class="block py-2 px-4 text-secondary-600 hover:text-primary-600 hover:bg-primary-50 rounded-lg transition-all">Inicio</a>
+                <a href="times.html" class="block py-2 px-4 text-secondary-600 hover:text-primary-600 hover:bg-primary-50 rounded-lg transition-all">Times</a>
+                <a href="partidas.html" class="block py-2 px-4 text-secondary-600 hover:text-primary-600 hover:bg-primary-50 rounded-lg transition-all">Partidas</a>
+                <a href="#" class="block py-2 px-4 text-primary-600 font-medium rounded-lg">Admin</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CONTEUDO -->
+    <main class="container mx-auto px-4 py-8">
+
+        <!-- HEADER DO TIME -->
+        <div class="hero-gradient rounded-3xl p-8 mb-8 text-white relative overflow-hidden animate-fade-in-up shadow-2xl">
+            <!-- Decorative elements -->
+            <div class="absolute top-0 right-0 w-80 h-80 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/3 blur-xl"></div>
+            <div class="absolute bottom-0 left-0 w-64 h-64 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/3 blur-xl"></div>
+            <div class="absolute top-1/2 left-1/2 w-96 h-96 bg-white/3 rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+
+            <div class="relative z-10">
+                <!-- Breadcrumb -->
+                <nav class="text-red-200 text-sm mb-6 flex items-center gap-2">
+                    <a href="index.html" class="hover:text-white transition-all hover:underline">Inicio</a>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                    </svg>
+                    <a href="times.html" class="hover:text-white transition-all hover:underline">Times</a>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                    </svg>
+                    <span class="text-white font-medium">Flamengo</span>
+                </nav>
+
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+                    <div>
+                        <div class="flex items-center gap-4 mb-3">
+                            <h1 class="text-5xl font-black tracking-tight">Flamengo</h1>
+                            <span class="bg-gradient-to-r from-emerald-400 to-green-500 text-white text-sm font-bold px-4 py-1.5 rounded-full shadow-lg animate-bounce-soft">
+                                1o Lugar
+                            </span>
+                        </div>
+                        <p class="text-red-200 text-lg flex items-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            Rio de Janeiro
+                        </p>
+                    </div>
+
+                    <div class="glass bg-white/10 rounded-2xl px-8 py-6 text-center team-badge-float">
+                        <span class="text-6xl font-black text-white">15</span>
+                        <span class="block text-red-200 text-sm font-semibold mt-1 uppercase tracking-wider">pontos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- GRID DE CONTEUDO -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+            <!-- COLUNA PRINCIPAL -->
+            <div class="lg:col-span-2 space-y-8">
+
+                <!-- ESTATISTICAS GERAIS -->
+                <div class="bg-white rounded-2xl shadow-xl shadow-secondary-200/50 p-6 animate-fade-in-up stagger-1">
+                    <h2 class="text-xl font-bold text-secondary-800 mb-6 flex items-center gap-3">
+                        <div class="w-10 h-10 bg-gradient-to-br from-primary-500 to-purple-600 rounded-xl flex items-center justify-center">
+                            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                            </svg>
+                        </div>
+                        Estatisticas Gerais
+                    </h2>
+
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="stat-card text-center p-5 bg-gradient-to-br from-secondary-50 to-secondary-100 rounded-2xl cursor-default">
+                            <span class="text-4xl font-black text-secondary-800">6</span>
+                            <span class="block text-secondary-500 text-sm font-medium mt-2">Jogos</span>
+                        </div>
+                        <div class="stat-card text-center p-5 bg-gradient-to-br from-emerald-50 to-green-100 rounded-2xl cursor-default">
+                            <span class="text-4xl font-black text-success-600">5</span>
+                            <span class="block text-secondary-500 text-sm font-medium mt-2">Vitorias</span>
+                        </div>
+                        <div class="stat-card text-center p-5 bg-gradient-to-br from-amber-50 to-yellow-100 rounded-2xl cursor-default">
+                            <span class="text-4xl font-black text-warning-600">0</span>
+                            <span class="block text-secondary-500 text-sm font-medium mt-2">Empates</span>
+                        </div>
+                        <div class="stat-card text-center p-5 bg-gradient-to-br from-red-50 to-rose-100 rounded-2xl cursor-default">
+                            <span class="text-4xl font-black text-danger-600">1</span>
+                            <span class="block text-secondary-500 text-sm font-medium mt-2">Derrotas</span>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-4 mt-6 pt-6 border-t border-secondary-100">
+                        <div class="text-center p-4 rounded-xl hover:bg-secondary-50 transition-all duration-300">
+                            <span class="text-3xl font-black text-success-600">12</span>
+                            <span class="block text-secondary-500 text-sm font-medium mt-1">Gols Pro</span>
+                        </div>
+                        <div class="text-center p-4 rounded-xl hover:bg-secondary-50 transition-all duration-300">
+                            <span class="text-3xl font-black text-danger-600">4</span>
+                            <span class="block text-secondary-500 text-sm font-medium mt-1">Gols Contra</span>
+                        </div>
+                        <div class="text-center p-4 rounded-xl hover:bg-secondary-50 transition-all duration-300">
+                            <span class="text-3xl font-black text-primary-600">+8</span>
+                            <span class="block text-secondary-500 text-sm font-medium mt-1">Saldo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ULTIMAS PARTIDAS -->
+                <div class="bg-white rounded-2xl shadow-xl shadow-secondary-200/50 overflow-hidden animate-fade-in-up stagger-2">
+                    <div class="bg-gradient-to-r from-secondary-800 to-secondary-900 text-white px-6 py-5 flex items-center gap-3">
+                        <div class="w-10 h-10 bg-white/10 rounded-xl flex items-center justify-center">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h2 class="text-lg font-bold">Ultimas Partidas</h2>
+                    </div>
+
+                    <div class="divide-y divide-secondary-100">
+                        <!-- Partida 1 - Vitoria -->
+                        <div class="match-row p-5">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-4">
+                                    <span class="result-badge w-12 h-12 bg-gradient-to-br from-emerald-400 to-green-500 text-white rounded-xl flex items-center justify-center font-bold text-lg shadow-lg shadow-green-500/30">V</span>
+                                    <div>
+                                        <div class="font-bold text-secondary-800 text-lg">Flamengo 3 x 1 Gremio</div>
+                                        <div class="text-sm text-secondary-500">Rodada 3 - 08/12/2024</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Partida 2 - Vitoria -->
+                        <div class="match-row p-5">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-4">
+                                    <span class="result-badge w-12 h-12 bg-gradient-to-br from-emerald-400 to-green-500 text-white rounded-xl flex items-center justify-center font-bold text-lg shadow-lg shadow-green-500/30">V</span>
+                                    <div>
+                                        <div class="font-bold text-secondary-800 text-lg">Flamengo 2 x 1 Corinthians</div>
+                                        <div class="text-sm text-secondary-500">Rodada 2 - 01/12/2024</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Partida 3 - Derrota -->
+                        <div class="match-row p-5">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-4">
+                                    <span class="result-badge w-12 h-12 bg-gradient-to-br from-red-400 to-rose-500 text-white rounded-xl flex items-center justify-center font-bold text-lg shadow-lg shadow-red-500/30">D</span>
+                                    <div>
+                                        <div class="font-bold text-secondary-800 text-lg">Palmeiras 2 x 1 Flamengo</div>
+                                        <div class="text-sm text-secondary-500">Rodada 1 - 24/11/2024</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Partida 4 - Vitoria -->
+                        <div class="match-row p-5">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-4">
+                                    <span class="result-badge w-12 h-12 bg-gradient-to-br from-emerald-400 to-green-500 text-white rounded-xl flex items-center justify-center font-bold text-lg shadow-lg shadow-green-500/30">V</span>
+                                    <div>
+                                        <div class="font-bold text-secondary-800 text-lg">Flamengo 2 x 0 Vasco</div>
+                                        <div class="text-sm text-secondary-500">Rodada 1 - 24/11/2024</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Partida 5 - Vitoria -->
+                        <div class="match-row p-5">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-4">
+                                    <span class="result-badge w-12 h-12 bg-gradient-to-br from-emerald-400 to-green-500 text-white rounded-xl flex items-center justify-center font-bold text-lg shadow-lg shadow-green-500/30">V</span>
+                                    <div>
+                                        <div class="font-bold text-secondary-800 text-lg">Flamengo 3 x 1 Botafogo</div>
+                                        <div class="text-sm text-secondary-500">Rodada 1 - 24/11/2024</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- COLUNA LATERAL -->
+            <div class="space-y-8">
+
+                <!-- APROVEITAMENTO -->
+                <div class="bg-white rounded-2xl shadow-xl shadow-secondary-200/50 p-6 animate-fade-in-up stagger-1">
+                    <h3 class="text-lg font-bold text-secondary-800 mb-5 flex items-center gap-2">
+                        <svg class="w-5 h-5 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                        </svg>
+                        Aproveitamento
+                    </h3>
+
+                    <div class="mb-5">
+                        <div class="flex justify-between text-sm mb-3">
+                            <span class="text-secondary-600 font-medium">Aproveitamento geral</span>
+                            <span class="font-bold text-primary-600 text-lg">83%</span>
+                        </div>
+                        <div class="w-full bg-secondary-100 rounded-full h-4 overflow-hidden">
+                            <div class="progress-bar bg-gradient-to-r from-primary-500 to-purple-600 h-4 rounded-full" style="width: 83%"></div>
+                        </div>
+                    </div>
+
+                    <div class="pt-5 border-t border-secondary-100">
+                        <span class="text-sm text-secondary-600 font-medium block mb-3">Ultimas 5 partidas</span>
+                        <div class="flex gap-2">
+                            <span class="form-indicator w-10 h-10 bg-gradient-to-br from-emerald-400 to-green-500 text-white rounded-xl flex items-center justify-center font-bold text-sm shadow-lg shadow-green-500/30 cursor-default">V</span>
+                            <span class="form-indicator w-10 h-10 bg-gradient-to-br from-emerald-400 to-green-500 text-white rounded-xl flex items-center justify-center font-bold text-sm shadow-lg shadow-green-500/30 cursor-default">V</span>
+                            <span class="form-indicator w-10 h-10 bg-gradient-to-br from-red-400 to-rose-500 text-white rounded-xl flex items-center justify-center font-bold text-sm shadow-lg shadow-red-500/30 cursor-default">D</span>
+                            <span class="form-indicator w-10 h-10 bg-gradient-to-br from-emerald-400 to-green-500 text-white rounded-xl flex items-center justify-center font-bold text-sm shadow-lg shadow-green-500/30 cursor-default">V</span>
+                            <span class="form-indicator w-10 h-10 bg-gradient-to-br from-emerald-400 to-green-500 text-white rounded-xl flex items-center justify-center font-bold text-sm shadow-lg shadow-green-500/30 cursor-default">V</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROXIMA PARTIDA -->
+                <div class="next-match-card bg-white rounded-2xl shadow-xl shadow-secondary-200/50 overflow-hidden animate-fade-in-up stagger-2">
+                    <div class="bg-gradient-to-r from-amber-500 to-orange-500 text-white px-6 py-5 relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+                        <h3 class="text-lg font-bold relative z-10 flex items-center gap-2">
+                            <svg class="w-5 h-5 animate-pulse-soft" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            Proxima Partida
+                        </h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-center">
+                            <div class="text-sm text-secondary-500 mb-4 font-medium uppercase tracking-wide">Rodada 4</div>
+                            <div class="flex items-center justify-center gap-6 mb-5">
+                                <div class="text-center">
+                                    <div class="w-16 h-16 bg-gradient-to-br from-red-100 to-red-200 rounded-2xl flex items-center justify-center mx-auto mb-2 shadow-lg">
+                                        <span class="text-red-600 font-black text-lg">FLA</span>
+                                    </div>
+                                    <span class="text-sm font-bold text-secondary-800">Flamengo</span>
+                                </div>
+                                <div class="text-center">
+                                    <span class="text-3xl font-black bg-gradient-to-r from-secondary-400 to-secondary-500 bg-clip-text text-transparent">VS</span>
+                                </div>
+                                <div class="text-center">
+                                    <div class="w-16 h-16 bg-gradient-to-br from-slate-100 to-slate-200 rounded-2xl flex items-center justify-center mx-auto mb-2 shadow-lg">
+                                        <span class="text-slate-600 font-black text-lg">SAO</span>
+                                    </div>
+                                    <span class="text-sm font-bold text-secondary-800">Sao Paulo</span>
+                                </div>
+                            </div>
+                            <div class="bg-gradient-to-r from-secondary-50 to-secondary-100 rounded-xl p-4">
+                                <div class="text-secondary-700 font-bold text-lg">Dom, 15/12/2024</div>
+                                <div class="text-secondary-500 text-sm font-medium">16:00</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ARTILHEIROS DO TIME -->
+                <div class="bg-white rounded-2xl shadow-xl shadow-secondary-200/50 overflow-hidden animate-fade-in-up stagger-3">
+                    <div class="bg-gradient-to-r from-primary-600 to-purple-600 text-white px-6 py-5 relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+                        <h3 class="text-lg font-bold relative z-10 flex items-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/>
+                            </svg>
+                            Artilheiros
+                        </h3>
+                    </div>
+                    <div class="divide-y divide-secondary-100">
+                        <div class="scorer-row p-4 flex justify-between items-center">
+                            <div>
+                                <span class="font-bold text-secondary-800">Pedro</span>
+                                <span class="text-xs text-secondary-400 block font-medium">Atacante</span>
+                            </div>
+                            <span class="scorer-badge bg-gradient-to-r from-primary-500 to-purple-600 text-white font-bold px-4 py-1.5 rounded-full shadow-lg shadow-primary-500/30">5</span>
+                        </div>
+                        <div class="scorer-row p-4 flex justify-between items-center">
+                            <div>
+                                <span class="font-bold text-secondary-800">Gabigol</span>
+                                <span class="text-xs text-secondary-400 block font-medium">Atacante</span>
+                            </div>
+                            <span class="scorer-badge bg-gradient-to-r from-secondary-200 to-secondary-300 text-secondary-700 font-bold px-4 py-1.5 rounded-full">4</span>
+                        </div>
+                        <div class="scorer-row p-4 flex justify-between items-center">
+                            <div>
+                                <span class="font-bold text-secondary-800">Arrascaeta</span>
+                                <span class="text-xs text-secondary-400 block font-medium">Meia</span>
+                            </div>
+                            <span class="scorer-badge bg-gradient-to-r from-secondary-200 to-secondary-300 text-secondary-700 font-bold px-4 py-1.5 rounded-full">3</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ACOES -->
+                <div class="bg-white rounded-2xl shadow-xl shadow-secondary-200/50 p-6 animate-fade-in-up stagger-4">
+                    <h3 class="text-lg font-bold text-secondary-800 mb-5 flex items-center gap-2">
+                        <svg class="w-5 h-5 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                        Acoes
+                    </h3>
+                    <div class="space-y-3">
+                        <a href="#" class="block w-full bg-gradient-to-r from-primary-500 to-purple-600 hover:from-primary-600 hover:to-purple-700 text-white text-center py-3.5 rounded-xl font-semibold transition-all duration-300 shadow-lg shadow-primary-500/30 hover:shadow-primary-500/50 hover:scale-[1.02] btn-shine">
+                            Editar Time
+                        </a>
+                        <a href="times.html" class="block w-full bg-secondary-100 hover:bg-secondary-200 text-secondary-700 text-center py-3.5 rounded-xl font-semibold transition-all duration-300 hover:scale-[1.02]">
+                            Voltar para Lista
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gradient-to-r from-secondary-900 via-secondary-800 to-secondary-900 text-white mt-16 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\"60\" height=\"60\" viewBox=\"0 0 60 60\" xmlns=\"http://www.w3.org/2000/svg\"%3E%3Cg fill=\"none\" fill-rule=\"evenodd\"%3E%3Cg fill=\"%239C92AC\" fill-opacity=\"0.03\"%3E%3Cpath d=\"M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-50"></div>
+        <div class="container mx-auto px-4 py-10 relative z-10">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="text-center md:text-left">
+                    <h3 class="text-xl font-bold bg-gradient-to-r from-white to-secondary-300 bg-clip-text text-transparent">Sistema de Campeonato</h3>
+                    <p class="text-secondary-400 text-sm mt-1">Gerencie seu campeonato de forma simples e elegante</p>
+                </div>
+                <div class="flex items-center gap-2 text-secondary-400 text-sm">
+                    <span>Feito com</span>
+                    <svg class="w-5 h-5 text-red-500 animate-pulse-soft" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                    </svg>
+                    <span>Python + Django</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,304 @@
+{% extends 'base.html' %}
+
+{% block title %}Partidas - Campeonato{% endblock %}
+
+{% block content %}
+
+<!-- CABECALHO DA PAGINA -->
+<div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-8">
+    <div>
+        <h1 class="text-3xl font-bold text-secondary-800">Partidas</h1>
+        <p class="text-secondary-500">Todas as partidas do campeonato</p>
+    </div>
+    <a href="/admin/partidas/partida/add/" class="bg-primary-500 hover:bg-primary-600 text-white px-4 py-2 rounded-lg font-medium transition flex items-center gap-2">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+        </svg>
+        Nova Partida
+    </a>
+</div>
+
+<!-- FILTROS -->
+<div class="bg-white rounded-2xl shadow-lg p-4 mb-8">
+    <div class="flex flex-wrap gap-4 items-center">
+        <span class="text-secondary-600 font-medium">Filtrar por:</span>
+
+        <!-- Filtro de Rodada -->
+        <select class="bg-secondary-100 border-0 rounded-lg px-4 py-2 text-secondary-700 focus:ring-2 focus:ring-primary-500">
+            <option value="">Todas as rodadas</option>
+            <option value="1">Rodada 1</option>
+            <option value="2" selected>Rodada 2</option>
+            <option value="3">Rodada 3</option>
+        </select>
+
+        <!-- Filtro de Status -->
+        <select class="bg-secondary-100 border-0 rounded-lg px-4 py-2 text-secondary-700 focus:ring-2 focus:ring-primary-500">
+            <option value="">Todos os status</option>
+            <option value="agendada">Agendadas</option>
+            <option value="em_andamento">Em andamento</option>
+            <option value="finalizada">Finalizadas</option>
+        </select>
+
+        <!-- Filtro de Time -->
+        <select class="bg-secondary-100 border-0 rounded-lg px-4 py-2 text-secondary-700 focus:ring-2 focus:ring-primary-500">
+            <option value="">Todos os times</option>
+            <option value="1">Flamengo</option>
+            <option value="2">Palmeiras</option>
+            <option value="3">Sao Paulo</option>
+            <option value="4">Vasco</option>
+        </select>
+    </div>
+</div>
+
+<!-- PARTIDAS POR RODADA -->
+<div class="space-y-8">
+
+    <!-- RODADA 3 - PROXIMAS -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+        <div class="bg-warning-500 text-white px-6 py-4 flex justify-between items-center">
+            <h2 class="text-xl font-bold flex items-center gap-2">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                Rodada 3
+            </h2>
+            <span class="bg-white/20 px-3 py-1 rounded-full text-sm">Proximas</span>
+        </div>
+
+        <div class="divide-y divide-secondary-200">
+            <!-- Partida Agendada 1 -->
+            <div class="p-6 hover:bg-secondary-50 transition">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                    <!-- Times -->
+                    <div class="flex items-center gap-4 flex-1">
+                        <div class="text-right flex-1">
+                            <span class="font-bold text-secondary-800 text-lg">Flamengo</span>
+                        </div>
+                        <div class="bg-warning-100 text-warning-700 px-4 py-2 rounded-lg font-bold text-center min-w-[100px]">
+                            <div class="text-xs text-warning-600 mb-1">Dom, 15/12</div>
+                            <div>16:00</div>
+                        </div>
+                        <div class="text-left flex-1">
+                            <span class="font-bold text-secondary-800 text-lg">Sao Paulo</span>
+                        </div>
+                    </div>
+                    <!-- Acoes -->
+                    <div class="flex gap-2">
+                        <a href="/admin/partidas/partida/7/change/" class="text-primary-600 hover:text-primary-700 text-sm font-medium px-3 py-1 bg-primary-50 rounded-lg">
+                            Editar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Partida Agendada 2 -->
+            <div class="p-6 hover:bg-secondary-50 transition">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                    <div class="flex items-center gap-4 flex-1">
+                        <div class="text-right flex-1">
+                            <span class="font-bold text-secondary-800 text-lg">Palmeiras</span>
+                        </div>
+                        <div class="bg-warning-100 text-warning-700 px-4 py-2 rounded-lg font-bold text-center min-w-[100px]">
+                            <div class="text-xs text-warning-600 mb-1">Dom, 15/12</div>
+                            <div>18:30</div>
+                        </div>
+                        <div class="text-left flex-1">
+                            <span class="font-bold text-secondary-800 text-lg">Corinthians</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="/admin/partidas/partida/8/change/" class="text-primary-600 hover:text-primary-700 text-sm font-medium px-3 py-1 bg-primary-50 rounded-lg">
+                            Editar
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- RODADA 2 - FINALIZADAS -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+        <div class="bg-success-500 text-white px-6 py-4 flex justify-between items-center">
+            <h2 class="text-xl font-bold flex items-center gap-2">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                Rodada 2
+            </h2>
+            <span class="bg-white/20 px-3 py-1 rounded-full text-sm">Finalizada</span>
+        </div>
+
+        <div class="divide-y divide-secondary-200">
+            <!-- Partida Finalizada 1 -->
+            <div class="p-6 hover:bg-secondary-50 transition">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                    <div class="flex items-center gap-4 flex-1">
+                        <div class="text-right flex-1">
+                            <span class="font-bold text-secondary-800 text-lg">Flamengo</span>
+                            <span class="block text-xs text-success-600">Vencedor</span>
+                        </div>
+                        <div class="bg-primary-100 text-primary-800 px-4 py-2 rounded-lg font-bold text-center min-w-[100px]">
+                            <div class="text-2xl">3 x 1</div>
+                        </div>
+                        <div class="text-left flex-1">
+                            <span class="font-bold text-secondary-800 text-lg">Gremio</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="/partida/5" class="text-primary-600 hover:text-primary-700 text-sm font-medium px-3 py-1 bg-primary-50 rounded-lg">
+                            Detalhes
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Partida Finalizada 2 -->
+            <div class="p-6 hover:bg-secondary-50 transition">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                    <div class="flex items-center gap-4 flex-1">
+                        <div class="text-right flex-1">
+                            <span class="font-bold text-secondary-800 text-lg">Palmeiras</span>
+                            <span class="block text-xs text-success-600">Vencedor</span>
+                        </div>
+                        <div class="bg-primary-100 text-primary-800 px-4 py-2 rounded-lg font-bold text-center min-w-[100px]">
+                            <div class="text-2xl">2 x 0</div>
+                        </div>
+                        <div class="text-left flex-1">
+                            <span class="font-bold text-secondary-800 text-lg">Sao Paulo</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="/partida/6" class="text-primary-600 hover:text-primary-700 text-sm font-medium px-3 py-1 bg-primary-50 rounded-lg">
+                            Detalhes
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Partida Finalizada 3 - Empate -->
+            <div class="p-6 hover:bg-secondary-50 transition">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                    <div class="flex items-center gap-4 flex-1">
+                        <div class="text-right flex-1">
+                            <span class="font-bold text-secondary-800 text-lg">Fluminense</span>
+                        </div>
+                        <div class="bg-secondary-200 text-secondary-700 px-4 py-2 rounded-lg font-bold text-center min-w-[100px]">
+                            <div class="text-2xl">2 x 2</div>
+                            <div class="text-xs">Empate</div>
+                        </div>
+                        <div class="text-left flex-1">
+                            <span class="font-bold text-secondary-800 text-lg">Gremio</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="/partida/4" class="text-primary-600 hover:text-primary-700 text-sm font-medium px-3 py-1 bg-primary-50 rounded-lg">
+                            Detalhes
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- RODADA 1 -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+        <div class="bg-secondary-600 text-white px-6 py-4 flex justify-between items-center">
+            <h2 class="text-xl font-bold flex items-center gap-2">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                Rodada 1
+            </h2>
+            <span class="bg-white/20 px-3 py-1 rounded-full text-sm">Finalizada</span>
+        </div>
+
+        <div class="divide-y divide-secondary-200">
+            <!-- Partida 1 -->
+            <div class="p-6 hover:bg-secondary-50 transition">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                    <div class="flex items-center gap-4 flex-1">
+                        <div class="text-right flex-1">
+                            <span class="font-bold text-secondary-800 text-lg">Flamengo</span>
+                            <span class="block text-xs text-success-600">Vencedor</span>
+                        </div>
+                        <div class="bg-primary-100 text-primary-800 px-4 py-2 rounded-lg font-bold text-center min-w-[100px]">
+                            <div class="text-2xl">2 x 0</div>
+                        </div>
+                        <div class="text-left flex-1">
+                            <span class="font-bold text-secondary-800 text-lg">Vasco</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="/partida/1" class="text-primary-600 hover:text-primary-700 text-sm font-medium px-3 py-1 bg-primary-50 rounded-lg">
+                            Detalhes
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Partida 2 -->
+            <div class="p-6 hover:bg-secondary-50 transition">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                    <div class="flex items-center gap-4 flex-1">
+                        <div class="text-right flex-1">
+                            <span class="font-bold text-secondary-800 text-lg">Palmeiras</span>
+                            <span class="block text-xs text-success-600">Vencedor</span>
+                        </div>
+                        <div class="bg-primary-100 text-primary-800 px-4 py-2 rounded-lg font-bold text-center min-w-[100px]">
+                            <div class="text-2xl">2 x 1</div>
+                        </div>
+                        <div class="text-left flex-1">
+                            <span class="font-bold text-secondary-800 text-lg">Flamengo</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="/partida/2" class="text-primary-600 hover:text-primary-700 text-sm font-medium px-3 py-1 bg-primary-50 rounded-lg">
+                            Detalhes
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Partida 3 -->
+            <div class="p-6 hover:bg-secondary-50 transition">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                    <div class="flex items-center gap-4 flex-1">
+                        <div class="text-right flex-1">
+                            <span class="font-bold text-secondary-800 text-lg">Sao Paulo</span>
+                        </div>
+                        <div class="bg-secondary-200 text-secondary-700 px-4 py-2 rounded-lg font-bold text-center min-w-[100px]">
+                            <div class="text-2xl">1 x 1</div>
+                            <div class="text-xs">Empate</div>
+                        </div>
+                        <div class="text-left flex-1">
+                            <span class="font-bold text-secondary-800 text-lg">Corinthians</span>
+                        </div>
+                    </div>
+                    <div class="flex gap-2">
+                        <a href="/partida/3" class="text-primary-600 hover:text-primary-700 text-sm font-medium px-3 py-1 bg-primary-50 rounded-lg">
+                            Detalhes
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- PAGINACAO -->
+<div class="flex justify-center mt-8">
+    <nav class="flex items-center gap-2">
+        <a href="#" class="px-4 py-2 rounded-lg bg-secondary-200 text-secondary-500 cursor-not-allowed">
+            Anterior
+        </a>
+        <a href="#" class="px-4 py-2 rounded-lg bg-primary-500 text-white font-medium">1</a>
+        <a href="#" class="px-4 py-2 rounded-lg bg-secondary-100 text-secondary-700 hover:bg-secondary-200 transition">2</a>
+        <a href="#" class="px-4 py-2 rounded-lg bg-secondary-100 text-secondary-700 hover:bg-secondary-200 transition">3</a>
+        <a href="#" class="px-4 py-2 rounded-lg bg-secondary-100 text-secondary-700 hover:bg-secondary-200 transition">
+            Proximo
+        </a>
+    </nav>
+</div>
+
+{% endblock %}

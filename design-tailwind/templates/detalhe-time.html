@@ -1,0 +1,246 @@
+{% extends 'base.html' %}
+
+{% block title %}Flamengo - Campeonato{% endblock %}
+
+{% block content %}
+
+<!-- HEADER DO TIME -->
+<div class="bg-gradient-to-r from-primary-600 to-primary-800 rounded-2xl p-8 mb-8 text-white relative overflow-hidden">
+    <!-- Decoracao de fundo -->
+    <div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+    <div class="absolute bottom-0 left-0 w-48 h-48 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/2"></div>
+
+    <div class="relative z-10">
+        <!-- Breadcrumb -->
+        <nav class="text-primary-200 text-sm mb-4">
+            <a href="/" class="hover:text-white transition">Inicio</a>
+            <span class="mx-2">→</span>
+            <a href="/times" class="hover:text-white transition">Times</a>
+            <span class="mx-2">→</span>
+            <span class="text-white">Flamengo</span>
+        </nav>
+
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+            <div>
+                <div class="flex items-center gap-3 mb-2">
+                    <h1 class="text-4xl font-bold">Flamengo</h1>
+                    <span class="bg-success-500 text-white text-sm font-bold px-3 py-1 rounded-full">
+                        1o Lugar
+                    </span>
+                </div>
+                <p class="text-primary-200">Rio de Janeiro</p>
+            </div>
+
+            <!-- Pontos em destaque -->
+            <div class="bg-white/10 backdrop-blur rounded-xl px-6 py-4 text-center">
+                <span class="text-5xl font-bold">15</span>
+                <span class="block text-primary-200 text-sm">pontos</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- GRID DE CONTEUDO -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+    <!-- COLUNA PRINCIPAL -->
+    <div class="lg:col-span-2 space-y-8">
+
+        <!-- ESTATISTICAS GERAIS -->
+        <div class="bg-white rounded-2xl shadow-lg p-6">
+            <h2 class="text-xl font-bold text-secondary-800 mb-6">Estatisticas Gerais</h2>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <!-- Jogos -->
+                <div class="text-center p-4 bg-secondary-50 rounded-xl">
+                    <span class="text-3xl font-bold text-secondary-800">6</span>
+                    <span class="block text-secondary-500 text-sm mt-1">Jogos</span>
+                </div>
+                <!-- Vitorias -->
+                <div class="text-center p-4 bg-success-50 rounded-xl">
+                    <span class="text-3xl font-bold text-success-600">5</span>
+                    <span class="block text-secondary-500 text-sm mt-1">Vitorias</span>
+                </div>
+                <!-- Empates -->
+                <div class="text-center p-4 bg-warning-50 rounded-xl">
+                    <span class="text-3xl font-bold text-warning-600">0</span>
+                    <span class="block text-secondary-500 text-sm mt-1">Empates</span>
+                </div>
+                <!-- Derrotas -->
+                <div class="text-center p-4 bg-danger-50 rounded-xl">
+                    <span class="text-3xl font-bold text-danger-600">1</span>
+                    <span class="block text-secondary-500 text-sm mt-1">Derrotas</span>
+                </div>
+            </div>
+
+            <!-- Gols -->
+            <div class="grid grid-cols-3 gap-4 mt-6 pt-6 border-t border-secondary-200">
+                <div class="text-center">
+                    <span class="text-2xl font-bold text-success-600">12</span>
+                    <span class="block text-secondary-500 text-sm">Gols Pro</span>
+                </div>
+                <div class="text-center">
+                    <span class="text-2xl font-bold text-danger-600">4</span>
+                    <span class="block text-secondary-500 text-sm">Gols Contra</span>
+                </div>
+                <div class="text-center">
+                    <span class="text-2xl font-bold text-primary-600">+8</span>
+                    <span class="block text-secondary-500 text-sm">Saldo</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ULTIMAS PARTIDAS -->
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+            <div class="bg-secondary-800 text-white px-6 py-4">
+                <h2 class="text-lg font-bold">Ultimas Partidas</h2>
+            </div>
+
+            <div class="divide-y divide-secondary-200">
+                <!-- Partida 1 - Vitoria -->
+                <div class="p-4 hover:bg-secondary-50 transition">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-4">
+                            <span class="w-8 h-8 bg-success-500 text-white rounded-full flex items-center justify-center font-bold text-sm">V</span>
+                            <div>
+                                <div class="font-semibold text-secondary-800">Flamengo 3 x 1 Gremio</div>
+                                <div class="text-sm text-secondary-500">Rodada 2 - 08/12/2024</div>
+                            </div>
+                        </div>
+                        <a href="/partida/5" class="text-primary-600 hover:text-primary-700 text-sm font-medium">
+                            Ver detalhes →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Partida 2 - Vitoria -->
+                <div class="p-4 hover:bg-secondary-50 transition">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-4">
+                            <span class="w-8 h-8 bg-success-500 text-white rounded-full flex items-center justify-center font-bold text-sm">V</span>
+                            <div>
+                                <div class="font-semibold text-secondary-800">Flamengo 2 x 0 Vasco</div>
+                                <div class="text-sm text-secondary-500">Rodada 1 - 01/12/2024</div>
+                            </div>
+                        </div>
+                        <a href="/partida/1" class="text-primary-600 hover:text-primary-700 text-sm font-medium">
+                            Ver detalhes →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Partida 3 - Derrota -->
+                <div class="p-4 hover:bg-secondary-50 transition">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-4">
+                            <span class="w-8 h-8 bg-danger-500 text-white rounded-full flex items-center justify-center font-bold text-sm">D</span>
+                            <div>
+                                <div class="font-semibold text-secondary-800">Palmeiras 2 x 1 Flamengo</div>
+                                <div class="text-sm text-secondary-500">Rodada 1 - 01/12/2024</div>
+                            </div>
+                        </div>
+                        <a href="/partida/2" class="text-primary-600 hover:text-primary-700 text-sm font-medium">
+                            Ver detalhes →
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Partida 4 - Empate -->
+                <div class="p-4 hover:bg-secondary-50 transition">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-4">
+                            <span class="w-8 h-8 bg-warning-500 text-white rounded-full flex items-center justify-center font-bold text-sm">E</span>
+                            <div>
+                                <div class="font-semibold text-secondary-800">Flamengo 1 x 1 Sao Paulo</div>
+                                <div class="text-sm text-secondary-500">Rodada 1 - 01/12/2024</div>
+                            </div>
+                        </div>
+                        <a href="/partida/3" class="text-primary-600 hover:text-primary-700 text-sm font-medium">
+                            Ver detalhes →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- COLUNA LATERAL -->
+    <div class="space-y-8">
+
+        <!-- APROVEITAMENTO -->
+        <div class="bg-white rounded-2xl shadow-lg p-6">
+            <h3 class="text-lg font-bold text-secondary-800 mb-4">Aproveitamento</h3>
+
+            <!-- Barra de progresso -->
+            <div class="mb-4">
+                <div class="flex justify-between text-sm mb-2">
+                    <span class="text-secondary-600">Aproveitamento geral</span>
+                    <span class="font-bold text-primary-600">83%</span>
+                </div>
+                <div class="w-full bg-secondary-200 rounded-full h-3">
+                    <div class="bg-primary-500 h-3 rounded-full" style="width: 83%"></div>
+                </div>
+            </div>
+
+            <!-- Sequencia -->
+            <div class="pt-4 border-t border-secondary-200">
+                <span class="text-sm text-secondary-600 block mb-2">Ultimas 5 partidas</span>
+                <div class="flex gap-2">
+                    <span class="w-8 h-8 bg-success-500 text-white rounded-full flex items-center justify-center font-bold text-xs">V</span>
+                    <span class="w-8 h-8 bg-success-500 text-white rounded-full flex items-center justify-center font-bold text-xs">V</span>
+                    <span class="w-8 h-8 bg-danger-500 text-white rounded-full flex items-center justify-center font-bold text-xs">D</span>
+                    <span class="w-8 h-8 bg-success-500 text-white rounded-full flex items-center justify-center font-bold text-xs">V</span>
+                    <span class="w-8 h-8 bg-success-500 text-white rounded-full flex items-center justify-center font-bold text-xs">V</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- PROXIMA PARTIDA -->
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+            <div class="bg-warning-500 text-white px-6 py-4">
+                <h3 class="text-lg font-bold">Proxima Partida</h3>
+            </div>
+            <div class="p-6">
+                <div class="text-center">
+                    <div class="text-sm text-secondary-500 mb-2">Rodada 3</div>
+                    <div class="flex items-center justify-center gap-4 mb-4">
+                        <div class="text-center">
+                            <div class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-1">
+                                <span class="text-primary-600 font-bold">FLA</span>
+                            </div>
+                            <span class="text-sm font-semibold">Flamengo</span>
+                        </div>
+                        <span class="text-2xl font-bold text-secondary-400">VS</span>
+                        <div class="text-center">
+                            <div class="w-12 h-12 bg-secondary-100 rounded-full flex items-center justify-center mx-auto mb-1">
+                                <span class="text-secondary-600 font-bold">SAO</span>
+                            </div>
+                            <span class="text-sm font-semibold">Sao Paulo</span>
+                        </div>
+                    </div>
+                    <div class="bg-secondary-100 rounded-lg p-3">
+                        <div class="text-secondary-600 font-medium">Dom, 15/12/2024</div>
+                        <div class="text-secondary-500 text-sm">16:00</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ACOES -->
+        <div class="bg-white rounded-2xl shadow-lg p-6">
+            <h3 class="text-lg font-bold text-secondary-800 mb-4">Acoes</h3>
+            <div class="space-y-3">
+                <a href="/admin/times/time/1/change/" class="block w-full bg-primary-500 hover:bg-primary-600 text-white text-center py-3 rounded-lg font-medium transition">
+                    Editar Time
+                </a>
+                <a href="/times" class="block w-full bg-secondary-200 hover:bg-secondary-300 text-secondary-700 text-center py-3 rounded-lg font-medium transition">
+                    Voltar para Lista
+                </a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

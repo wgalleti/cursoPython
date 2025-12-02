@@ -1,0 +1,210 @@
+{% extends 'base.html' %}
+
+{% block title %}Times - Campeonato{% endblock %}
+
+{% block content %}
+
+<!-- CABECALHO DA PAGINA -->
+<div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-8">
+    <div>
+        <h1 class="text-3xl font-bold text-secondary-800">Times</h1>
+        <p class="text-secondary-500">Todos os times do campeonato</p>
+    </div>
+    <a href="/admin/times/time/add/" class="bg-primary-500 hover:bg-primary-600 text-white px-4 py-2 rounded-lg font-medium transition flex items-center gap-2">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+        </svg>
+        Novo Time
+    </a>
+</div>
+
+<!-- GRID DE CARDS -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+
+    <!-- CARD TIME 1 - LIDER -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+        <!-- Header do Card com cor do time -->
+        <div class="bg-gradient-to-r from-primary-500 to-primary-600 p-4 relative">
+            <!-- Badge de posicao -->
+            <div class="absolute top-3 right-3">
+                <span class="bg-success-500 text-white text-xs font-bold px-2 py-1 rounded-full">
+                    1o
+                </span>
+            </div>
+            <!-- Nome do time -->
+            <h3 class="text-xl font-bold text-white">Flamengo</h3>
+            <p class="text-primary-100 text-sm">Rio de Janeiro</p>
+        </div>
+
+        <!-- Estatisticas -->
+        <div class="p-4">
+            <!-- Pontos em destaque -->
+            <div class="text-center mb-4">
+                <span class="text-4xl font-bold text-primary-600">15</span>
+                <span class="text-secondary-500 text-sm block">pontos</span>
+            </div>
+
+            <!-- Grid de stats -->
+            <div class="grid grid-cols-3 gap-2 text-center">
+                <div class="bg-success-50 rounded-lg p-2">
+                    <span class="text-lg font-bold text-success-600">5</span>
+                    <span class="text-xs text-secondary-500 block">V</span>
+                </div>
+                <div class="bg-warning-50 rounded-lg p-2">
+                    <span class="text-lg font-bold text-warning-600">0</span>
+                    <span class="text-xs text-secondary-500 block">E</span>
+                </div>
+                <div class="bg-danger-50 rounded-lg p-2">
+                    <span class="text-lg font-bold text-danger-600">1</span>
+                    <span class="text-xs text-secondary-500 block">D</span>
+                </div>
+            </div>
+
+            <!-- Saldo de gols -->
+            <div class="flex justify-between items-center mt-4 pt-4 border-t border-secondary-200">
+                <span class="text-secondary-500 text-sm">Saldo de gols</span>
+                <span class="text-success-600 font-bold">+8</span>
+            </div>
+        </div>
+
+        <!-- Footer com link -->
+        <a href="/time/1" class="block bg-secondary-50 px-4 py-3 text-center text-primary-600 font-medium hover:bg-secondary-100 transition group-hover:bg-primary-50">
+            Ver detalhes →
+        </a>
+    </div>
+
+    <!-- CARD TIME 2 -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+        <div class="bg-gradient-to-r from-success-500 to-success-600 p-4 relative">
+            <div class="absolute top-3 right-3">
+                <span class="bg-white/20 text-white text-xs font-bold px-2 py-1 rounded-full">
+                    2o
+                </span>
+            </div>
+            <h3 class="text-xl font-bold text-white">Palmeiras</h3>
+            <p class="text-success-100 text-sm">Sao Paulo</p>
+        </div>
+        <div class="p-4">
+            <div class="text-center mb-4">
+                <span class="text-4xl font-bold text-primary-600">13</span>
+                <span class="text-secondary-500 text-sm block">pontos</span>
+            </div>
+            <div class="grid grid-cols-3 gap-2 text-center">
+                <div class="bg-success-50 rounded-lg p-2">
+                    <span class="text-lg font-bold text-success-600">4</span>
+                    <span class="text-xs text-secondary-500 block">V</span>
+                </div>
+                <div class="bg-warning-50 rounded-lg p-2">
+                    <span class="text-lg font-bold text-warning-600">1</span>
+                    <span class="text-xs text-secondary-500 block">E</span>
+                </div>
+                <div class="bg-danger-50 rounded-lg p-2">
+                    <span class="text-lg font-bold text-danger-600">1</span>
+                    <span class="text-xs text-secondary-500 block">D</span>
+                </div>
+            </div>
+            <div class="flex justify-between items-center mt-4 pt-4 border-t border-secondary-200">
+                <span class="text-secondary-500 text-sm">Saldo de gols</span>
+                <span class="text-success-600 font-bold">+5</span>
+            </div>
+        </div>
+        <a href="/time/2" class="block bg-secondary-50 px-4 py-3 text-center text-primary-600 font-medium hover:bg-secondary-100 transition group-hover:bg-primary-50">
+            Ver detalhes →
+        </a>
+    </div>
+
+    <!-- CARD TIME 3 -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+        <div class="bg-gradient-to-r from-secondary-600 to-secondary-700 p-4 relative">
+            <div class="absolute top-3 right-3">
+                <span class="bg-white/20 text-white text-xs font-bold px-2 py-1 rounded-full">
+                    3o
+                </span>
+            </div>
+            <h3 class="text-xl font-bold text-white">Sao Paulo</h3>
+            <p class="text-secondary-300 text-sm">Sao Paulo</p>
+        </div>
+        <div class="p-4">
+            <div class="text-center mb-4">
+                <span class="text-4xl font-bold text-primary-600">10</span>
+                <span class="text-secondary-500 text-sm block">pontos</span>
+            </div>
+            <div class="grid grid-cols-3 gap-2 text-center">
+                <div class="bg-success-50 rounded-lg p-2">
+                    <span class="text-lg font-bold text-success-600">3</span>
+                    <span class="text-xs text-secondary-500 block">V</span>
+                </div>
+                <div class="bg-warning-50 rounded-lg p-2">
+                    <span class="text-lg font-bold text-warning-600">1</span>
+                    <span class="text-xs text-secondary-500 block">E</span>
+                </div>
+                <div class="bg-danger-50 rounded-lg p-2">
+                    <span class="text-lg font-bold text-danger-600">2</span>
+                    <span class="text-xs text-secondary-500 block">D</span>
+                </div>
+            </div>
+            <div class="flex justify-between items-center mt-4 pt-4 border-t border-secondary-200">
+                <span class="text-secondary-500 text-sm">Saldo de gols</span>
+                <span class="text-success-600 font-bold">+1</span>
+            </div>
+        </div>
+        <a href="/time/3" class="block bg-secondary-50 px-4 py-3 text-center text-primary-600 font-medium hover:bg-secondary-100 transition group-hover:bg-primary-50">
+            Ver detalhes →
+        </a>
+    </div>
+
+    <!-- CARD TIME 4 - ZONA DE REBAIXAMENTO -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group border-2 border-danger-200">
+        <div class="bg-gradient-to-r from-danger-500 to-danger-600 p-4 relative">
+            <div class="absolute top-3 right-3">
+                <span class="bg-white/20 text-white text-xs font-bold px-2 py-1 rounded-full">
+                    4o
+                </span>
+            </div>
+            <h3 class="text-xl font-bold text-white">Vasco</h3>
+            <p class="text-danger-100 text-sm">Rio de Janeiro</p>
+        </div>
+        <div class="p-4">
+            <div class="text-center mb-4">
+                <span class="text-4xl font-bold text-danger-600">4</span>
+                <span class="text-secondary-500 text-sm block">pontos</span>
+            </div>
+            <div class="grid grid-cols-3 gap-2 text-center">
+                <div class="bg-success-50 rounded-lg p-2">
+                    <span class="text-lg font-bold text-success-600">1</span>
+                    <span class="text-xs text-secondary-500 block">V</span>
+                </div>
+                <div class="bg-warning-50 rounded-lg p-2">
+                    <span class="text-lg font-bold text-warning-600">1</span>
+                    <span class="text-xs text-secondary-500 block">E</span>
+                </div>
+                <div class="bg-danger-50 rounded-lg p-2">
+                    <span class="text-lg font-bold text-danger-600">4</span>
+                    <span class="text-xs text-secondary-500 block">D</span>
+                </div>
+            </div>
+            <div class="flex justify-between items-center mt-4 pt-4 border-t border-secondary-200">
+                <span class="text-secondary-500 text-sm">Saldo de gols</span>
+                <span class="text-danger-600 font-bold">-7</span>
+            </div>
+        </div>
+        <a href="/time/4" class="block bg-danger-50 px-4 py-3 text-center text-danger-600 font-medium hover:bg-danger-100 transition">
+            Ver detalhes →
+        </a>
+    </div>
+
+</div>
+
+<!-- LEGENDA -->
+<div class="mt-8 flex flex-wrap gap-4 justify-center text-sm">
+    <div class="flex items-center gap-2">
+        <span class="w-4 h-4 bg-success-500 rounded-full"></span>
+        <span class="text-secondary-600">Zona de classificacao</span>
+    </div>
+    <div class="flex items-center gap-2">
+        <span class="w-4 h-4 bg-danger-500 rounded-full"></span>
+        <span class="text-secondary-600">Zona de rebaixamento</span>
+    </div>
+</div>
+
+{% endblock %}

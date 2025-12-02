@@ -1,0 +1,502 @@
+{% extends 'base.html' %}
+
+{% block title %}Componentes - Referencia{% endblock %}
+
+{% block content %}
+
+<!-- CABECALHO -->
+<div class="mb-8">
+    <h1 class="text-3xl font-bold text-secondary-800">Biblioteca de Componentes</h1>
+    <p class="text-secondary-500">Referencia de todos os componentes disponiveis para uso</p>
+</div>
+
+<!-- INDICE -->
+<div class="bg-white rounded-2xl shadow-lg p-6 mb-8">
+    <h2 class="text-lg font-bold text-secondary-800 mb-4">Indice</h2>
+    <div class="flex flex-wrap gap-2">
+        <a href="#botoes" class="px-3 py-1 bg-primary-100 text-primary-700 rounded-full text-sm hover:bg-primary-200 transition">Botoes</a>
+        <a href="#badges" class="px-3 py-1 bg-primary-100 text-primary-700 rounded-full text-sm hover:bg-primary-200 transition">Badges</a>
+        <a href="#cards" class="px-3 py-1 bg-primary-100 text-primary-700 rounded-full text-sm hover:bg-primary-200 transition">Cards</a>
+        <a href="#alertas" class="px-3 py-1 bg-primary-100 text-primary-700 rounded-full text-sm hover:bg-primary-200 transition">Alertas</a>
+        <a href="#inputs" class="px-3 py-1 bg-primary-100 text-primary-700 rounded-full text-sm hover:bg-primary-200 transition">Inputs</a>
+        <a href="#tabelas" class="px-3 py-1 bg-primary-100 text-primary-700 rounded-full text-sm hover:bg-primary-200 transition">Tabelas</a>
+        <a href="#cores" class="px-3 py-1 bg-primary-100 text-primary-700 rounded-full text-sm hover:bg-primary-200 transition">Cores</a>
+    </div>
+</div>
+
+<!-- SECAO: BOTOES -->
+<section id="botoes" class="bg-white rounded-2xl shadow-lg p-6 mb-8">
+    <h2 class="text-xl font-bold text-secondary-800 mb-6 pb-2 border-b border-secondary-200">Botoes</h2>
+
+    <!-- Botoes Primarios -->
+    <div class="mb-6">
+        <h3 class="text-sm font-semibold text-secondary-600 uppercase mb-3">Primarios</h3>
+        <div class="flex flex-wrap gap-3">
+            <button class="bg-primary-500 hover:bg-primary-600 text-white px-4 py-2 rounded-lg font-medium transition">
+                Botao Padrao
+            </button>
+            <button class="bg-primary-500 hover:bg-primary-600 text-white px-4 py-2 rounded-lg font-medium transition flex items-center gap-2">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+                </svg>
+                Com Icone
+            </button>
+            <button class="bg-primary-500 hover:bg-primary-600 text-white px-6 py-3 rounded-xl font-medium transition">
+                Grande
+            </button>
+            <button class="bg-primary-500 hover:bg-primary-600 text-white px-3 py-1 rounded text-sm font-medium transition">
+                Pequeno
+            </button>
+        </div>
+    </div>
+
+    <!-- Botoes Secundarios -->
+    <div class="mb-6">
+        <h3 class="text-sm font-semibold text-secondary-600 uppercase mb-3">Secundarios</h3>
+        <div class="flex flex-wrap gap-3">
+            <button class="bg-secondary-200 hover:bg-secondary-300 text-secondary-700 px-4 py-2 rounded-lg font-medium transition">
+                Secundario
+            </button>
+            <button class="border-2 border-primary-500 text-primary-500 hover:bg-primary-500 hover:text-white px-4 py-2 rounded-lg font-medium transition">
+                Outline
+            </button>
+            <button class="text-primary-500 hover:text-primary-600 hover:underline font-medium transition">
+                Link
+            </button>
+        </div>
+    </div>
+
+    <!-- Botoes de Status -->
+    <div class="mb-6">
+        <h3 class="text-sm font-semibold text-secondary-600 uppercase mb-3">Status</h3>
+        <div class="flex flex-wrap gap-3">
+            <button class="bg-success-500 hover:bg-success-600 text-white px-4 py-2 rounded-lg font-medium transition">
+                Sucesso
+            </button>
+            <button class="bg-warning-500 hover:bg-warning-600 text-white px-4 py-2 rounded-lg font-medium transition">
+                Aviso
+            </button>
+            <button class="bg-danger-500 hover:bg-danger-600 text-white px-4 py-2 rounded-lg font-medium transition">
+                Perigo
+            </button>
+        </div>
+    </div>
+
+    <!-- Botoes Desabilitados -->
+    <div>
+        <h3 class="text-sm font-semibold text-secondary-600 uppercase mb-3">Desabilitados</h3>
+        <div class="flex flex-wrap gap-3">
+            <button class="bg-secondary-300 text-secondary-500 px-4 py-2 rounded-lg font-medium cursor-not-allowed" disabled>
+                Desabilitado
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- SECAO: BADGES -->
+<section id="badges" class="bg-white rounded-2xl shadow-lg p-6 mb-8">
+    <h2 class="text-xl font-bold text-secondary-800 mb-6 pb-2 border-b border-secondary-200">Badges</h2>
+
+    <div class="space-y-4">
+        <!-- Badges de Posicao -->
+        <div>
+            <h3 class="text-sm font-semibold text-secondary-600 uppercase mb-3">Posicao na Tabela</h3>
+            <div class="flex flex-wrap gap-3">
+                <span class="bg-success-500 text-white text-sm font-bold w-8 h-8 rounded-full flex items-center justify-center">1</span>
+                <span class="bg-secondary-300 text-secondary-700 text-sm font-bold w-8 h-8 rounded-full flex items-center justify-center">2</span>
+                <span class="bg-secondary-300 text-secondary-700 text-sm font-bold w-8 h-8 rounded-full flex items-center justify-center">3</span>
+                <span class="bg-danger-500 text-white text-sm font-bold w-8 h-8 rounded-full flex items-center justify-center">4</span>
+            </div>
+        </div>
+
+        <!-- Badges de Status -->
+        <div>
+            <h3 class="text-sm font-semibold text-secondary-600 uppercase mb-3">Status</h3>
+            <div class="flex flex-wrap gap-3">
+                <span class="bg-success-100 text-success-700 px-3 py-1 rounded-full text-sm font-medium">Ativo</span>
+                <span class="bg-warning-100 text-warning-700 px-3 py-1 rounded-full text-sm font-medium">Pendente</span>
+                <span class="bg-danger-100 text-danger-700 px-3 py-1 rounded-full text-sm font-medium">Inativo</span>
+                <span class="bg-secondary-200 text-secondary-600 px-3 py-1 rounded-full text-sm font-medium">Neutro</span>
+            </div>
+        </div>
+
+        <!-- Badges de Resultado -->
+        <div>
+            <h3 class="text-sm font-semibold text-secondary-600 uppercase mb-3">Resultados</h3>
+            <div class="flex flex-wrap gap-3">
+                <span class="w-8 h-8 bg-success-500 text-white rounded-full flex items-center justify-center font-bold text-sm">V</span>
+                <span class="w-8 h-8 bg-warning-500 text-white rounded-full flex items-center justify-center font-bold text-sm">E</span>
+                <span class="w-8 h-8 bg-danger-500 text-white rounded-full flex items-center justify-center font-bold text-sm">D</span>
+            </div>
+        </div>
+
+        <!-- Tags -->
+        <div>
+            <h3 class="text-sm font-semibold text-secondary-600 uppercase mb-3">Tags</h3>
+            <div class="flex flex-wrap gap-2">
+                <span class="bg-primary-100 text-primary-700 px-2 py-1 rounded text-xs font-medium">Rodada 1</span>
+                <span class="bg-primary-100 text-primary-700 px-2 py-1 rounded text-xs font-medium">Final</span>
+                <span class="bg-primary-100 text-primary-700 px-2 py-1 rounded text-xs font-medium">Classico</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECAO: CARDS -->
+<section id="cards" class="bg-white rounded-2xl shadow-lg p-6 mb-8">
+    <h2 class="text-xl font-bold text-secondary-800 mb-6 pb-2 border-b border-secondary-200">Cards</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card Simples -->
+        <div class="bg-secondary-50 rounded-xl p-6">
+            <h3 class="font-bold text-secondary-800 mb-2">Card Simples</h3>
+            <p class="text-secondary-600 text-sm">Conteudo do card com fundo suave.</p>
+        </div>
+
+        <!-- Card com Sombra -->
+        <div class="bg-white rounded-xl shadow-lg p-6">
+            <h3 class="font-bold text-secondary-800 mb-2">Card com Sombra</h3>
+            <p class="text-secondary-600 text-sm">Conteudo do card com sombra.</p>
+        </div>
+
+        <!-- Card com Borda -->
+        <div class="bg-white rounded-xl border-2 border-secondary-200 p-6">
+            <h3 class="font-bold text-secondary-800 mb-2">Card com Borda</h3>
+            <p class="text-secondary-600 text-sm">Conteudo do card com borda.</p>
+        </div>
+
+        <!-- Card com Header Colorido -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="bg-primary-500 text-white px-6 py-4">
+                <h3 class="font-bold">Header Colorido</h3>
+            </div>
+            <div class="p-6">
+                <p class="text-secondary-600 text-sm">Conteudo do card.</p>
+            </div>
+        </div>
+
+        <!-- Card de Estatistica -->
+        <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+            <span class="text-4xl font-bold text-primary-600">42</span>
+            <span class="block text-secondary-500 text-sm mt-1">Partidas</span>
+        </div>
+
+        <!-- Card Interativo -->
+        <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-xl hover:-translate-y-1 transition cursor-pointer">
+            <h3 class="font-bold text-secondary-800 mb-2">Card Interativo</h3>
+            <p class="text-secondary-600 text-sm">Passe o mouse para ver o efeito.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SECAO: ALERTAS -->
+<section id="alertas" class="bg-white rounded-2xl shadow-lg p-6 mb-8">
+    <h2 class="text-xl font-bold text-secondary-800 mb-6 pb-2 border-b border-secondary-200">Alertas</h2>
+
+    <div class="space-y-4">
+        <!-- Sucesso -->
+        <div class="bg-success-50 border border-success-200 text-success-700 px-4 py-3 rounded-lg flex items-start gap-3">
+            <svg class="w-5 h-5 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            <div>
+                <strong class="font-medium">Sucesso!</strong>
+                <p class="text-sm">Operacao realizada com sucesso.</p>
+            </div>
+        </div>
+
+        <!-- Erro -->
+        <div class="bg-danger-50 border border-danger-200 text-danger-700 px-4 py-3 rounded-lg flex items-start gap-3">
+            <svg class="w-5 h-5 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/>
+            </svg>
+            <div>
+                <strong class="font-medium">Erro!</strong>
+                <p class="text-sm">Algo deu errado. Tente novamente.</p>
+            </div>
+        </div>
+
+        <!-- Aviso -->
+        <div class="bg-warning-50 border border-warning-200 text-warning-700 px-4 py-3 rounded-lg flex items-start gap-3">
+            <svg class="w-5 h-5 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+            </svg>
+            <div>
+                <strong class="font-medium">Atencao!</strong>
+                <p class="text-sm">Verifique as informacoes antes de continuar.</p>
+            </div>
+        </div>
+
+        <!-- Info -->
+        <div class="bg-primary-50 border border-primary-200 text-primary-700 px-4 py-3 rounded-lg flex items-start gap-3">
+            <svg class="w-5 h-5 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/>
+            </svg>
+            <div>
+                <strong class="font-medium">Informacao</strong>
+                <p class="text-sm">Dica util para o usuario.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECAO: INPUTS -->
+<section id="inputs" class="bg-white rounded-2xl shadow-lg p-6 mb-8">
+    <h2 class="text-xl font-bold text-secondary-800 mb-6 pb-2 border-b border-secondary-200">Inputs</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Input Padrao -->
+        <div>
+            <label class="block text-sm font-medium text-secondary-700 mb-2">Input Padrao</label>
+            <input type="text" placeholder="Digite aqui..." class="w-full px-4 py-3 rounded-lg border border-secondary-300 focus:border-primary-500 focus:ring-2 focus:ring-primary-200 transition outline-none">
+        </div>
+
+        <!-- Input com Erro -->
+        <div>
+            <label class="block text-sm font-medium text-secondary-700 mb-2">Input com Erro</label>
+            <input type="text" value="Valor invalido" class="w-full px-4 py-3 rounded-lg border-2 border-danger-500 focus:ring-2 focus:ring-danger-200 transition outline-none">
+            <p class="mt-1 text-sm text-danger-500">Este campo e obrigatorio</p>
+        </div>
+
+        <!-- Select -->
+        <div>
+            <label class="block text-sm font-medium text-secondary-700 mb-2">Select</label>
+            <select class="w-full px-4 py-3 rounded-lg border border-secondary-300 focus:border-primary-500 focus:ring-2 focus:ring-primary-200 transition outline-none bg-white">
+                <option>Opcao 1</option>
+                <option>Opcao 2</option>
+                <option>Opcao 3</option>
+            </select>
+        </div>
+
+        <!-- Textarea -->
+        <div>
+            <label class="block text-sm font-medium text-secondary-700 mb-2">Textarea</label>
+            <textarea rows="3" placeholder="Digite sua mensagem..." class="w-full px-4 py-3 rounded-lg border border-secondary-300 focus:border-primary-500 focus:ring-2 focus:ring-primary-200 transition outline-none resize-none"></textarea>
+        </div>
+
+        <!-- Checkbox -->
+        <div>
+            <label class="block text-sm font-medium text-secondary-700 mb-3">Checkboxes</label>
+            <div class="space-y-2">
+                <label class="flex items-center gap-3 cursor-pointer">
+                    <input type="checkbox" checked class="w-5 h-5 rounded border-secondary-300 text-primary-500 focus:ring-primary-500">
+                    <span class="text-secondary-700">Opcao A</span>
+                </label>
+                <label class="flex items-center gap-3 cursor-pointer">
+                    <input type="checkbox" class="w-5 h-5 rounded border-secondary-300 text-primary-500 focus:ring-primary-500">
+                    <span class="text-secondary-700">Opcao B</span>
+                </label>
+            </div>
+        </div>
+
+        <!-- Radio -->
+        <div>
+            <label class="block text-sm font-medium text-secondary-700 mb-3">Radio Buttons</label>
+            <div class="space-y-2">
+                <label class="flex items-center gap-3 cursor-pointer">
+                    <input type="radio" name="radio-demo" checked class="w-5 h-5 border-secondary-300 text-primary-500 focus:ring-primary-500">
+                    <span class="text-secondary-700">Opcao 1</span>
+                </label>
+                <label class="flex items-center gap-3 cursor-pointer">
+                    <input type="radio" name="radio-demo" class="w-5 h-5 border-secondary-300 text-primary-500 focus:ring-primary-500">
+                    <span class="text-secondary-700">Opcao 2</span>
+                </label>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECAO: TABELAS -->
+<section id="tabelas" class="bg-white rounded-2xl shadow-lg p-6 mb-8">
+    <h2 class="text-xl font-bold text-secondary-800 mb-6 pb-2 border-b border-secondary-200">Tabelas</h2>
+
+    <div class="overflow-x-auto">
+        <table class="w-full">
+            <thead class="bg-secondary-100">
+                <tr>
+                    <th class="px-4 py-3 text-left text-xs font-semibold text-secondary-600 uppercase">#</th>
+                    <th class="px-4 py-3 text-left text-xs font-semibold text-secondary-600 uppercase">Time</th>
+                    <th class="px-4 py-3 text-center text-xs font-semibold text-secondary-600 uppercase">Pontos</th>
+                    <th class="px-4 py-3 text-center text-xs font-semibold text-secondary-600 uppercase">Status</th>
+                </tr>
+            </thead>
+            <tbody class="divide-y divide-secondary-200">
+                <tr class="bg-success-50 hover:bg-success-100 transition">
+                    <td class="px-4 py-4">
+                        <span class="bg-success-500 text-white text-sm font-bold w-7 h-7 rounded-full flex items-center justify-center">1</span>
+                    </td>
+                    <td class="px-4 py-4 font-semibold text-secondary-800">Flamengo</td>
+                    <td class="px-4 py-4 text-center font-bold">15</td>
+                    <td class="px-4 py-4 text-center">
+                        <span class="bg-success-100 text-success-700 px-2 py-1 rounded-full text-xs font-medium">Lider</span>
+                    </td>
+                </tr>
+                <tr class="hover:bg-secondary-50 transition">
+                    <td class="px-4 py-4">
+                        <span class="bg-secondary-300 text-secondary-700 text-sm font-bold w-7 h-7 rounded-full flex items-center justify-center">2</span>
+                    </td>
+                    <td class="px-4 py-4 font-semibold text-secondary-800">Palmeiras</td>
+                    <td class="px-4 py-4 text-center font-bold">13</td>
+                    <td class="px-4 py-4 text-center">
+                        <span class="bg-secondary-200 text-secondary-600 px-2 py-1 rounded-full text-xs font-medium">Normal</span>
+                    </td>
+                </tr>
+                <tr class="bg-danger-50 hover:bg-danger-100 transition">
+                    <td class="px-4 py-4">
+                        <span class="bg-danger-500 text-white text-sm font-bold w-7 h-7 rounded-full flex items-center justify-center">4</span>
+                    </td>
+                    <td class="px-4 py-4 font-semibold text-secondary-800">Vasco</td>
+                    <td class="px-4 py-4 text-center font-bold">4</td>
+                    <td class="px-4 py-4 text-center">
+                        <span class="bg-danger-100 text-danger-700 px-2 py-1 rounded-full text-xs font-medium">Rebaixamento</span>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- SECAO: CORES -->
+<section id="cores" class="bg-white rounded-2xl shadow-lg p-6 mb-8">
+    <h2 class="text-xl font-bold text-secondary-800 mb-6 pb-2 border-b border-secondary-200">Paleta de Cores</h2>
+
+    <div class="space-y-6">
+        <!-- Primary -->
+        <div>
+            <h3 class="text-sm font-semibold text-secondary-600 uppercase mb-3">Primary</h3>
+            <div class="flex flex-wrap gap-2">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary-50 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">50</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary-100 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">100</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary-200 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">200</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary-300 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">300</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary-400 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">400</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary-500 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">500</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary-600 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">600</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary-700 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">700</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary-800 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">800</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary-900 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">900</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Secondary -->
+        <div>
+            <h3 class="text-sm font-semibold text-secondary-600 uppercase mb-3">Secondary</h3>
+            <div class="flex flex-wrap gap-2">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-secondary-50 rounded-lg mb-1 border"></div>
+                    <span class="text-xs text-secondary-500">50</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-secondary-100 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">100</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-secondary-200 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">200</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-secondary-300 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">300</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-secondary-400 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">400</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-secondary-500 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">500</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-secondary-600 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">600</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-secondary-700 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">700</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-secondary-800 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">800</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-secondary-900 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">900</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Status Colors -->
+        <div>
+            <h3 class="text-sm font-semibold text-secondary-600 uppercase mb-3">Status</h3>
+            <div class="flex flex-wrap gap-4">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-success-500 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">Success</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-warning-500 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">Warning</span>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-danger-500 rounded-lg mb-1"></div>
+                    <span class="text-xs text-secondary-500">Danger</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- COMO ALTERAR CORES -->
+<section class="bg-primary-50 border border-primary-200 rounded-2xl p-6">
+    <h2 class="text-xl font-bold text-primary-800 mb-4">Como Alterar as Cores</h2>
+    <p class="text-primary-700 mb-4">
+        Para personalizar as cores do sistema, edite o arquivo <code class="bg-primary-100 px-2 py-1 rounded">base.html</code>
+        e altere os valores HEX na configuracao do Tailwind:
+    </p>
+    <pre class="bg-secondary-800 text-green-400 p-4 rounded-lg overflow-x-auto text-sm">
+tailwind.config = {
+    theme: {
+        extend: {
+            colors: {
+                primary: {
+                    500: '#3b82f6',  // Altere esta cor
+                    600: '#2563eb',  // E esta para hover
+                },
+                // ...
+            }
+        }
+    }
+}</pre>
+</section>
+
+{% endblock %}
